@@ -1,30 +1,30 @@
 {
  "https://apps.kalmarium.com/": {
   "date": "2026-12-07",
-  "hash": "d3eb90b59d68904e"
+  "hash": "a42b1e51c7279c0f"
  },
  "https://apps.kalmarium.com/about/": {
   "date": "2026-12-07",
-  "hash": "8294c93efa0a3132"
+  "hash": "3adbae1b92477254"
  },
  "https://apps.kalmarium.com/games/": {
   "date": "2026-12-07",
-  "hash": "4c8a5940a8a551ca"
+  "hash": "f4eef4ab23f640e5"
  },
  "https://apps.kalmarium.com/learning/": {
-  "date": "2026-11-26",
-  "hash": "47a0f441f6be1b2e"
+  "date": "2026-12-07",
+  "hash": "90fe8e1bb9645dfd"
  },
  "https://apps.kalmarium.com/press/": {
   "date": "2026-12-07",
-  "hash": "ab56c2145a368cae"
+  "hash": "b050ef3f9f1b0e5a"
  },
  "https://apps.kalmarium.com/privacy-policy.html": {
-  "date": "2026-11-26",
-  "hash": "bf05c8ebfb8be4f1"
+  "date": "2026-12-07",
+  "hash": "08a1a2849a8c30af"
  },
  "https://apps.kalmarium.com/tools/": {
-  "date": "2026-11-26",
-  "hash": "4e14db4c8dd84451"
+  "date": "2026-12-07",
+  "hash": "80d2ffb68cc2d1b1"
  }
 }

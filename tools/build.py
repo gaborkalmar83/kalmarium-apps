@@ -28,15 +28,15 @@ OG_W, OG_H = 1200, 630
 # Title (25-65 chars) and description (70-170 chars) per page, from docs/PLAN.md section D.
 SEO = {
     "home": ("Kalmarium Apps: Android Apps and Games by Kalmarium Services",
-             "Nine Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools."),
+             "Ten Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools."),
     "about": ("About Kalmarium Services: Android Apps from the Netherlands",
               "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands, making Android apps and games for Google Play. Company facts and contact."),
     "press": ("Kalmarium Apps Press Kit: Icons, Screenshots and Facts",
-              "Press kit for the nine Android apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
+              "Press kit for the ten apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
     "games": ("Android Games by Kalmarium: Trivia, Mahjong, Tank Shooter",
               "Three Android games you can play offline: Knowdrop trivia quiz, Mahjong365 solitaire and Tankageddon, a tank shooter with 99 boss fights."),
-    "learning": ("Learning Apps for Android: Languages and Microsoft Exams",
-                 "Learn words with the Lingua Pairs memory game, read books in two languages with Bilingua, and practise for 47 Microsoft certification exams with Prep 4 Cert."),
+    "learning": ("Learning Apps for Android: Languages, Grammar, Microsoft Exams",
+                 "Learn words with Lingua Pairs, read books with Bilingua, study grammar with Bilingua Tutor and practise for 47 Microsoft exams with Prep 4 Cert."),
     "tools": ("Android Tools and Fun: WiFi Analyzer, Intercom, Fold Prank",
               "Ultimate Network Troubleshooter for WiFi and speed checks, Lazy Intercom for calling the family without shouting, and Crack A Fold, a prank for foldable phones."),
 }
@@ -170,15 +170,17 @@ def ld_website(s):
 
 def ld_app(s, a, medium):
     node = {
-        "@type": a["schemaType"], "@id": a["site"] + "#app", "name": a["name"], "description": a["hook"], "operatingSystem": "Android, iOS" if s.appstore(a) else "Android",
+        "@type": a["schemaType"], "@id": a["site"] + "#app", "name": a["name"], "description": a["hook"] if medium != "home" else None, "operatingSystem": "Android, iOS" if s.appstore(a) else "Android",
         "applicationCategory": a["applicationCategory"], "url": a["site"], "installUrl": s.play(a, medium),
         "image": s.abs("img/%s/tile.webp" % a["id"]),
         "offers": {"@type": "Offer", "price": str(a["offerPrice"]), "priceCurrency": a.get("offerCurrency", "EUR")},
-        "author": {"@id": s.url + "/#org"}, "publisher": {"@id": s.url + "/#org"}, "sameAs": [s.playpage(a)] + ([s.appstore(a)] if s.appstore(a) else []),
+        "author": {"@id": s.url + "/#org"},
     }
+    if s.appstore(a):
+        node["sameAs"] = [s.appstore(a)]  # the Play page is already the installUrl
     if a["schemaType"] == "VideoGame":
         node["gamePlatform"] = ["Android", "iOS"] if s.appstore(a) else "Android"
-    return node
+    return compact(node)  # the home list leaves out the description: the hook is visible right above it
 
 
 def ld_video(s, a):
@@ -305,8 +307,9 @@ def page_shell(s, page, title, desc, path, main, graph=None, noindex=False):
 # ---------------------------------------------------------------- app blocks
 def img_tag(s, rel, alt, default, cls="", lazy=True, extra="", force=None):
     w, h = force or s.size_of(rel, default)
-    return '<img%s src="/%s" width="%d" height="%d" alt="%s"%s decoding="async"%s>' % (
-        ' class="%s"' % cls if cls else "", E(rel), w, h, E(alt), ' loading="lazy"' if lazy else "", extra)
+    # loading=lazy already defers decoding, so decoding=async is only added for the eager images
+    return '<img%s src="/%s" width="%d" height="%d" alt="%s"%s%s>' % (
+        ' class="%s"' % cls if cls else "", E(rel), w, h, E(alt), ' loading="lazy"' if lazy else ' decoding="async"', extra)
 
 
 def media_block(s, a, tall_ok=True):
@@ -335,10 +338,10 @@ def buttons(s, a, medium):
     return (
         '<div class="btns">'
         '<a class="play-badge" href="%s" rel="noopener" aria-label="Get it on Google Play: %s">'
-        '<img src="/img/google-play-badge.png" width="646" height="250" alt="Get it on Google Play" loading="lazy" decoding="async"></a>'
+        '<img src="/img/google-play-badge.png" width="646" height="250" alt="Get it on Google Play" loading="lazy"></a>'
         '%s'
-        '<a class="btn alt" href="%s" aria-label="More about %s, the %s, on its own website">More about %s</a></div>'
-        % (E(s.play(a, medium)), E(a["name"]), store_btn(s, a), E(s.sitelink(a, medium)), E(a["name"]), E(a["descriptor"]), E(a["name"]))
+        '<a class="btn alt" href="%s" aria-label="More about %s on its own website">More about %s</a></div>'
+        % (E(s.play(a, medium)), E(a["name"]), store_btn(s, a), E(s.sitelink(a, medium)), E(a["name"]), E(a["name"]))
     )
 
 
@@ -489,7 +492,7 @@ def page_home(s):
            E(site["email"]), E(site["email"]), E(site["playDeveloper"])))
     main = (
         '<section class="wrap hero" aria-labelledby="top-h">\n'
-        '<p class="kicker">The catalogue &middot; %d apps &middot; Android</p>\n'
+        '<p class="kicker">The catalogue &middot; %d apps &middot; Android, some also on iOS</p>\n'
         '<h1 id="top-h">%s</h1>\n'
         '<p class="lede">%s</p>\n<ol class="strip" aria-label="All apps">%s</ol>\n<div class="ruler" aria-hidden="true"></div>\n</section>\n'
         '%s\n<section class="band" aria-labelledby="how-h"><div class="wrap">\n<h2 id="how-h">How we build</h2>\n<ol>%s</ol>\n</div></section>\n%s'
@@ -576,9 +579,9 @@ def page_about(s):
     ai = E(site.get("aiNote") or "Some artwork on this site is AI-generated.")
     main = (
         '<div class="wrap phead">\n%s\n<h1>About Kalmarium Services</h1>\n'
-        '<p class="lede">An independent Android studio in Almere, the Netherlands, with nine apps and games on Google Play.</p>\n</div>\n'
+        '<p class="lede">An independent Android studio in Almere, the Netherlands, with ten apps and games on Google Play.</p>\n</div>\n'
         '<div class="wrap doc wide">\n<h2>Who we are</h2>\n%s\n'
-        '<h2>The nine apps</h2>\n<table class="tbl"><thead><tr><th scope="col">App</th><th scope="col">What it does</th>'
+        '<h2>The ten apps</h2>\n<table class="tbl"><thead><tr><th scope="col">App</th><th scope="col">What it does</th>'
         '<th scope="col">Price</th><th scope="col">Links</th></tr></thead><tbody>%s</tbody></table>\n'
         '<h2>How we build</h2>\n<ul class="pts">%s</ul>\n'
         '<h2>Company facts</h2>\n%s\n'
@@ -644,7 +647,7 @@ def page_press(s):
         % (kb(fsz(s, "brand/dev-icon-512.png")), kb(fsz(s, "brand/play-header-4096x2304.jpg")), kb(fsz(s, "assets/logo.svg"))))
     main = (
         '<div class="wrap phead">\n%s\n<h1>Press kit</h1>\n'
-        '<p class="lede">Icons, screenshots and plain facts for the nine Android apps by Kalmarium Services. Free to use in articles and reviews about the apps. '
+        '<p class="lede">Icons, screenshots and plain facts for the ten apps by Kalmarium Services, all on Google Play and some also on the App Store. Free to use in articles and reviews about the apps. '
         'Please do not alter the icons. There are no ratings or download numbers here because we do not publish any.</p>\n</div>\n'
         '<div class="wrap">\n<section class="deep" aria-labelledby="dev-h">\n<h2 id="dev-h">Kalmarium Services</h2>\n'
         '<p class="hook">Independent studio in %s, the Netherlands. Apps and games for Android, published on Google Play.</p>\n%s\n'

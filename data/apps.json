@@ -10,9 +10,9 @@
     "playDeveloper": "https://play.google.com/store/apps/developer?id=Kalmarium+Services",
     "youtubeChannel": "https://www.youtube.com/@kalmariumservices",
     "homeTitle": "Kalmarium Apps: Android Apps and Games by Kalmarium Services",
-    "homeDescription": "Nine Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools.",
+    "homeDescription": "Ten Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools.",
     "h1": "Android apps and games by Kalmarium",
-    "lead": "Nine small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: games, learning apps and tools. Knowdrop and Mahjong365 are also on the App Store for iPhone and iPad. Each page says plainly what it costs and what it does.",
+    "lead": "Ten small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: games, learning apps and tools. Knowdrop, Mahjong365 and Bilingua Tutor are also on the App Store for iPhone and iPad. Each page says plainly what it costs and what it does.",
     "howWeBuild": [
       {
         "title": "No account to start",
@@ -20,11 +20,11 @@
       },
       {
         "title": "No forced subscription",
-        "text": "Eight of the nine apps have no subscription. Knowdrop offers an optional Plus subscription, and it is never needed to play."
+        "text": "Nine of the ten apps have no subscription. Knowdrop offers an optional Plus subscription, and it is never needed to play."
       },
       {
         "title": "Small ads only",
-        "text": "Where an app shows ads, they are small banners that stay out of the way, and a one-time purchase removes them. Bilingua and Crack A Fold have none."
+        "text": "Where an app shows ads, they are small banners that stay out of the way, and a one-time purchase removes them. Bilingua, Bilingua Tutor and Crack A Fold have none."
       },
       {
         "title": "Prices stated up front",
@@ -66,10 +66,10 @@
       "id": "learning",
       "name": "Learning",
       "path": "/learning/",
-      "title": "Learning Apps for Android: Languages and Microsoft Exams",
-      "description": "Learn words with the Lingua Pairs memory game, read books in two languages with Bilingua, and practise for 47 Microsoft certification exams with Prep 4 Cert.",
-      "h1": "Learning apps for Android: languages and Microsoft exams",
-      "intro": "Three apps for learning by doing. Lingua Pairs builds vocabulary with a memory game, Bilingua lets you read your own books with a translation under every sentence, and Prep 4 Cert prepares you for Microsoft certification exams with original practice questions. None of them needs an account or a subscription.",
+      "title": "Learning Apps for Android: Languages, Grammar, Microsoft Exams",
+      "description": "Learn words with Lingua Pairs, read books with Bilingua, study grammar with Bilingua Tutor and practise for 47 Microsoft exams with Prep 4 Cert.",
+      "h1": "Learning apps for Android: languages, grammar and Microsoft exams",
+      "intro": "Four apps for learning by doing. Lingua Pairs builds vocabulary with a memory game, Bilingua lets you read your own books with a translation under every sentence, Bilingua Tutor explains the grammar rule behind every mistake, and Prep 4 Cert prepares you for Microsoft certification exams with original practice questions. None of them needs an account or a subscription.",
       "faq": [
         {
           "q": "Which app is best for learning vocabulary?",
@@ -85,7 +85,11 @@
         },
         {
           "q": "Do these apps need an account or a subscription?",
-          "a": "No account for any of them, and no subscription. Lingua Pairs and Prep 4 Cert are free with a small banner that a one-time purchase removes. Bilingua has no ads, a 14-day free trial and then one payment."
+          "a": "No account for any of them, and no subscription. Lingua Pairs and Prep 4 Cert are free with a small banner that a one-time purchase removes. Bilingua has no ads, a 14-day free trial and then one payment. Bilingua Tutor has no ads either: its grammar map and reviews stay free, and its AI features need a one-time unlock after a 14-day trial on Android."
+        },
+        {
+          "q": "Which app is best for learning grammar?",
+          "a": "Bilingua Tutor. Its grammar map has 343 hand-written rules for Dutch, German, Finnish, Hungarian and English, each with the reason it exists, and Lucy, an AI tutor, corrects one thing at a time. Lucy is an AI and can be wrong. It is a separate app from Bilingua, the book reader, and it is also on the App Store."
         }
       ]
     },
@@ -339,6 +343,43 @@
         "description": "A promo video for Bilingua: a translation under every sentence, word lookup, flashcards and offline translation."
       },
       "youtube": "ditH32F_NWM"
+    },
+    {
+      "id": "bilingua-tutor",
+      "name": "Bilingua Tutor",
+      "descriptor": "AI language tutor with a grammar map",
+      "category": "learning",
+      "package": "com.bilingua.tutor",
+      "appStore": {"id": "6843179348", "url": "https://apps.apple.com/app/id6843179348"},
+      "site": "https://tutor.kalmarium.com/",
+      "hook": "Shows which grammar rule you broke and why it exists, then brings it back just before you would forget it",
+      "bullets": [
+        "343 hand-written rules for Dutch, German, Finnish, Hungarian, English",
+        "Lucy, an AI tutor, corrects one thing at a time, with the rule",
+        "Runs on your phone or your own AI provider; no account, no ads"
+      ],
+      "audience": "Language learners who want to understand the grammar",
+      "price": "Free to download, no ads; grammar map and reviews stay free; AI features free for 14 days on Android, then a one-time unlock (no subscription)",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "EducationalApplication",
+      "accent": "#6fb36b",
+      "long": "Most apps tell you a sentence is wrong. Bilingua Tutor shows you which rule you broke and why that rule exists, lets you drill it, and brings it back a few days later, just before you would forget it. The grammar map holds 343 hand-written rules for Dutch, German, Finnish, Hungarian and English, with colour-coded example sentences, and it works offline. Lucy, an AI tutor, chats in the language you are learning and corrects one thing at a time. She can run on your phone or use an AI provider you choose with your own key. There is no account and no ads. Lucy is an AI and can be wrong, so her answers are labelled.",
+      "who": "Learners of Dutch, German, Finnish, Hungarian or English who want to understand why a rule exists, not just tap through exercises.",
+      "pick": "Bilingua Tutor to study grammar and practise with an AI tutor. Bilingua is the one for reading books.",
+      "alt": {
+        "icon": "Bilingua Tutor app icon",
+        "tile": "Bilingua Tutor, an AI language tutor that explains why, beside two phone screens with a grammar rule and a chat with Lucy",
+        "shots": [
+          "The Bilingua Tutor grammar map with Dutch article rules grouped by topic and level",
+          "A rule page for de versus het with the reason the rule exists and colour-coded examples",
+          "Lucy correcting a Dutch sentence with the rule behind the correction, labelled as AI-generated"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
     },
     {
       "id": "prep4cert",

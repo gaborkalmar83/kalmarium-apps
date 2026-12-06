@@ -526,7 +526,7 @@ def test_jsonld(root, data, docs):
                         bad.append("%s: FAQ question not shown on the page: %s" % (rel, q["name"][:50]))
         elif faqs:
             bad.append("%s: FAQPage without visible FAQ" % rel)
-    ok_or_fail("T04", bad, "JSON-LD parses; ItemList 9/3/3/3; no rating or count fields; VideoObject only for self-hosted clips; FAQ matches visible text")
+    ok_or_fail("T04", bad, "JSON-LD parses; ItemList 10/3/4/3; no rating or count fields; VideoObject only for self-hosted clips; FAQ matches visible text")
 
 
 def test_hue(root):

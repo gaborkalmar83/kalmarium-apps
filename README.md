@@ -1,6 +1,6 @@
 # Kalmarium Apps hub
 
-Source of https://apps.kalmarium.com/, the catalogue of the nine Kalmarium Android apps. A static site for GitHub Pages: the repo root is the site root, there is no framework and no runtime dependency.
+Source of https://apps.kalmarium.com/, the catalogue of the ten Kalmarium apps (all on Android, some also on iPhone and iPad). A static site for GitHub Pages: the repo root is the site root, there is no framework and no runtime dependency.
 
 ## How it is built
 
