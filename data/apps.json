@@ -12,7 +12,7 @@
     "homeTitle": "Kalmarium Apps: Android Apps and Games by Kalmarium Services",
     "homeDescription": "Nine Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools.",
     "h1": "Android apps and games by Kalmarium",
-    "lead": "Nine small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: games, learning apps and tools. Each page says plainly what it costs and what it does.",
+    "lead": "Nine small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: games, learning apps and tools. Knowdrop and Mahjong365 are also on the App Store for iPhone and iPad. Each page says plainly what it costs and what it does.",
     "howWeBuild": [
       {
         "title": "No account to start",
@@ -31,7 +31,7 @@
         "text": "What is free, what costs money and what an ad-free purchase does is written on this site and on each Google Play listing."
       }
     ],
-    "about": "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands. We make Android apps and games and publish them on Google Play. Questions, ideas or a mistake to report? Email kalmariumservices@gmail.com.",
+    "about": "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands. We make Android apps and games and publish them on Google Play. Some are also on the Apple App Store. Questions, ideas or a mistake to report? Email kalmariumservices@gmail.com.",
     "aiNote": "Some artwork on this site is AI-generated."
   },
   "categories": [
@@ -124,6 +124,7 @@
       "descriptor": "daily trivia quiz",
       "category": "games",
       "package": "com.kalmarium.quizdrop",
+      "appStore": {"id": "6840039359", "url": "https://apps.apple.com/app/id6840039359"},
       "site": "https://knowdrop.kalmarium.com/",
       "hook": "A fresh Daily Drop of 10 fact-checked questions every day, plus picture rounds and friend battles",
       "bullets": [
@@ -170,6 +171,7 @@
       "descriptor": "daily mahjong solitaire",
       "category": "games",
       "package": "com.kalmarium.mahjong365",
+      "appStore": {"id": "6840308458", "url": "https://apps.apple.com/app/id6840308458"},
       "site": "https://mahjong365.kalmarium.com/",
       "hook": "Calm mahjong solitaire with a new level for every day of the year, large tiles and no pop-up ads",
       "bullets": [

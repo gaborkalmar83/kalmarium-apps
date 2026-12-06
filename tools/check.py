@@ -415,6 +415,9 @@ def test_links(root, data, docs):
                     if "referrer=utm_source%3Dhub%26utm_medium%3D" not in url:
                         bad.append("%s: Play referrer not percent-encoded as specified: %s" % (rel, url[:90]))
                     seen_play.add((rel, pkg))
+                elif u.netloc == "apps.apple.com":
+                    if url not in {(a.get("appStore") or {}).get("url") for a in data["apps"]}:
+                        bad.append("%s: App Store link not listed in data/apps.json appStore: %s" % (rel, url[:90]))
                 elif tag == "a" and k == "href":
                     if not any(url.startswith(s) for s in sites.values()) and u.netloc not in (
                             "kalmarium.com", "www.youtube.com", "play.google.com"):
@@ -949,6 +952,8 @@ def test_live(root, data, docs):
     for a in data["apps"]:
         links.append((a["name"] + " site", a["site"], None))
         links.append((a["name"] + " Play", "https://play.google.com/store/apps/details?id=%s&hl=en" % a["package"], a["package"]))
+        if (a.get("appStore") or {}).get("url"):
+            links.append((a["name"] + " App Store", a["appStore"]["url"], None))
     links.append(("Play developer page", data["site"]["playDeveloper"], None))
     with concurrent.futures.ThreadPoolExecutor(6) as ex:
         out = list(ex.map(lambda t: fetch(t[1], 30), links))

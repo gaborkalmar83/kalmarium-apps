@@ -120,6 +120,12 @@ class Site:
         return ("https://play.google.com/store/apps/details?id=%s&referrer=utm_source%%3Dhub%%26utm_medium%%3D%s"
                 % (a["package"], medium))
 
+    def appstore(self, a):
+        return (a.get("appStore") or {}).get("url")
+
+    def platforms(self, a):
+        return "Android, iPhone and iPad" if self.appstore(a) else "Android"
+
     def playpage(self, a):
         return "https://play.google.com/store/apps/details?id=%s" % a["package"]
 
@@ -164,14 +170,14 @@ def ld_website(s):
 
 def ld_app(s, a, medium):
     node = {
-        "@type": a["schemaType"], "@id": a["site"] + "#app", "name": a["name"], "description": a["hook"], "operatingSystem": "Android",
+        "@type": a["schemaType"], "@id": a["site"] + "#app", "name": a["name"], "description": a["hook"], "operatingSystem": "Android, iOS" if s.appstore(a) else "Android",
         "applicationCategory": a["applicationCategory"], "url": a["site"], "installUrl": s.play(a, medium),
         "image": s.abs("img/%s/tile.webp" % a["id"]),
         "offers": {"@type": "Offer", "price": str(a["offerPrice"]), "priceCurrency": a.get("offerCurrency", "EUR")},
-        "author": {"@id": s.url + "/#org"}, "publisher": {"@id": s.url + "/#org"}, "sameAs": [s.playpage(a)],
+        "author": {"@id": s.url + "/#org"}, "publisher": {"@id": s.url + "/#org"}, "sameAs": [s.playpage(a)] + ([s.appstore(a)] if s.appstore(a) else []),
     }
     if a["schemaType"] == "VideoGame":
-        node["gamePlatform"] = "Android"
+        node["gamePlatform"] = ["Android", "iOS"] if s.appstore(a) else "Android"
     return node
 
 
@@ -330,9 +336,18 @@ def buttons(s, a, medium):
         '<div class="btns">'
         '<a class="play-badge" href="%s" rel="noopener" aria-label="Get it on Google Play: %s">'
         '<img src="/img/google-play-badge.png" width="646" height="250" alt="Get it on Google Play" loading="lazy" decoding="async"></a>'
+        '%s'
         '<a class="btn alt" href="%s" aria-label="More about %s, the %s, on its own website">More about %s</a></div>'
-        % (E(s.play(a, medium)), E(a["name"]), E(s.sitelink(a, medium)), E(a["name"]), E(a["descriptor"]), E(a["name"]))
+        % (E(s.play(a, medium)), E(a["name"]), store_btn(s, a), E(s.sitelink(a, medium)), E(a["name"]), E(a["descriptor"]), E(a["name"]))
     )
+
+
+def store_btn(s, a):
+    u = s.appstore(a)
+    if not u:
+        return ""
+    return ('<a class="store-btn" href="%s" rel="noopener" aria-label="Download on the App Store: %s">'
+            '<small>Download on the</small><b>App Store</b></a>' % (E(u), E(a["name"])))
 
 
 def ms_note(a):
@@ -350,11 +365,11 @@ def entry_home(s, a, medium, flip):
         '<div class="txt">\n<p class="no" aria-hidden="true">%s<small>/ %02d</small></p>\n'
         '<div class="eh">%s<h3 id="%s-h"><a href="%s">%s</a></h3></div>\n'
         '<p class="hook">%s</p>\n<ul class="pts">%s</ul>\n'
-        '<dl class="spec"><div><dt>Platform</dt><dd>Android</dd></div><div><dt>For</dt><dd>%s</dd></div>'
+        '<dl class="spec"><div><dt>Platform</dt><dd>%s</dd></div><div><dt>For</dt><dd>%s</dd></div>'
         '<div><dt>Price</dt><dd>%s</dd></div></dl>\n%s\n%s\n</div>\n'
         '<figure class="tile">%s</figure>\n</article>'
         % (" flip" if flip else "", E(a["id"]), E(a["id"]), E(a["accent"]), n, s.total, icon, E(a["id"]),
-           E(s.sitelink(a, medium)), app_label(a), E(a["hook"]), bullets, E(a["audience"]), E(a["price"]),
+           E(s.sitelink(a, medium)), app_label(a), E(a["hook"]), bullets, E(s.platforms(a)), E(a["audience"]), E(a["price"]),
            ms_note(a), buttons(s, a, medium), media_block(s, a))
     )
 
@@ -605,11 +620,13 @@ def page_press(s):
     blocks = []
     for a in s.apps:
         spec = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (k, v)
-                       for k, v in (("Platform", "Android"), ("Price", E(a["price"])), ("For", E(a["audience"]))))
+                       for k, v in (("Platform", s.platforms(a)), ("Price", E(a["price"])), ("For", E(a["audience"]))))
         spec += ('<div><dt>Package</dt><dd>%s</dd></div><div><dt>Site</dt><dd><a href="%s">%s</a></dd></div>'
                  '<div><dt>Play</dt><dd><a href="%s" rel="noopener">%s on Google Play</a></dd></div>'
                  % (E(a["package"]), E(s.sitelink(a, "press")), E(a["site"].replace("https://", "").rstrip("/")),
                     E(s.play(a, "press")), E(a["name"])))
+        if s.appstore(a):
+            spec += '<div><dt>App Store</dt><dd><a href="%s" rel="noopener">%s on the App Store</a></dd></div>' % (E(s.appstore(a)), E(a["name"]))
         if a.get("aiArt"):
             spec += "<div><dt>Art</dt><dd>Some of the artwork is AI-generated.</dd></div>"
         dl = "".join('<li><a href="%s">%s %s</a>, %s %s, %s</li>' % (E(path), E(a["name"]), label.lower(), dim, fmt, kb(n))
