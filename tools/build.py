@@ -349,8 +349,9 @@ def store_btn(s, a):
     u = s.appstore(a)
     if not u:
         return ""
-    return ('<a class="store-btn" href="%s" rel="noopener" aria-label="Download on the App Store: %s">'
-            '<small>Download on the</small><b>App Store</b></a>' % (E(u), E(a["name"])))
+    return ('<a class="app-badge" href="%s" rel="noopener">'
+            '<img src="/img/app-store-badge.svg" width="120" height="40" alt="Download %s on the App Store" loading="lazy"></a>'
+            % (E(u), E(a["name"])))
 
 
 def ms_note(a):

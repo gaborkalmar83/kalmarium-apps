@@ -76,10 +76,8 @@ h1 em{display:block;font-weight:400;color:var(--brand)}
 .btn.alt:hover{background:var(--brand);color:var(--on-brand)}
 .play-badge{display:inline-flex}
 .play-badge img{width:200px;height:auto}
-.store-btn{display:inline-flex;flex-direction:column;justify-content:center;box-sizing:border-box;min-width:150px;height:60px;padding:0 18px;border-radius:9px;background:#000;color:#fff;border:1px solid #a6a6a6;line-height:1.1;text-decoration:none}
-.store-btn small{font-size:11px;letter-spacing:.02em}
-.store-btn b{font-size:20px;font-weight:600}
-.store-btn:hover{text-decoration:none;background:#1c1c1e}
+.app-badge{display:inline-flex}
+.app-badge img{height:58px;width:auto}
 .tile{margin:0;padding:8px;background:var(--surface);border:1px solid var(--line)}
 .tile figcaption{padding:10px 2px 2px;font-size:14px}
 .tile>img,.tile>.vid>img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
