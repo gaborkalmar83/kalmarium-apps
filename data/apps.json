@@ -268,6 +268,10 @@
       "descriptor": "idle tower defense",
       "category": "games",
       "package": "com.kalmarium.gleamhold",
+      "appStore": {
+        "id": "6844777391",
+        "url": "https://apps.apple.com/app/id6844777391"
+      },
       "site": "https://gleamhold.kalmarium.com/",
       "hook": "Defend a glowing citadel on floating islands: 99 levels, an endless island, no ads during a level",
       "bullets": [
@@ -302,6 +306,10 @@
       "descriptor": "3D maze chase",
       "category": "games",
       "package": "com.kalmarium.cybermaniac",
+      "appStore": {
+        "id": "6846502480",
+        "url": "https://apps.apple.com/app/id6846502480"
+      },
       "site": "https://cybermaniac.kalmarium.com/",
       "hook": "Guide a chrome droid up a 99-floor sci-fi tower and outsmart the security daemons",
       "bullets": [
