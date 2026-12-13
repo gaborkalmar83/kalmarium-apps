@@ -10,9 +10,9 @@
     "playDeveloper": "https://play.google.com/store/apps/developer?id=Kalmarium+Services",
     "youtubeChannel": "https://www.youtube.com/@kalmariumservices",
     "homeTitle": "Kalmarium Apps: Android Apps and Games by Kalmarium Services",
-    "homeDescription": "Ten Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools.",
+    "homeDescription": "Thirteen Android apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice and network tools.",
     "h1": "Android apps and games by Kalmarium",
-    "lead": "Ten small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: games, learning apps and tools. Knowdrop, Mahjong365 and Bilingua Tutor are also on the App Store for iPhone and iPad. Each page says plainly what it costs and what it does.",
+    "lead": "Thirteen small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: six games, four learning apps and three tools. Twelve are on Google Play and Stitch Parade is coming soon. Knowdrop, Mahjong365, Lingua Pairs and Bilingua Tutor are also on the App Store for iPhone and iPad. Each page says plainly what it costs and what it does.",
     "howWeBuild": [
       {
         "title": "No account to start",
@@ -20,11 +20,11 @@
       },
       {
         "title": "No forced subscription",
-        "text": "Nine of the ten apps have no subscription. Knowdrop offers an optional Plus subscription, and it is never needed to play."
+        "text": "Twelve of the thirteen apps have no subscription. Knowdrop offers an optional Plus subscription, and it is never needed to play."
       },
       {
         "title": "Small ads only",
-        "text": "Where an app shows ads, they are small banners that stay out of the way, and a one-time purchase removes them. Bilingua, Bilingua Tutor and Crack A Fold have none."
+        "text": "Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. A one-time purchase removes the ads. Bilingua, Bilingua Tutor and Crack A Fold have none."
       },
       {
         "title": "Prices stated up front",
@@ -40,25 +40,29 @@
       "name": "Games",
       "path": "/games/",
       "title": "Android Games by Kalmarium: Trivia, Mahjong, Tank Shooter",
-      "description": "Three Android games you can play offline: Knowdrop trivia quiz, Mahjong365 solitaire and Tankageddon, a tank shooter with 99 boss fights.",
-      "h1": "Offline Android games: trivia, mahjong and a tank shooter",
-      "intro": "Three games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, and an arcade tank shooter with a full campaign. All three can be played without an internet connection and without an account. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
+      "description": "Six Android games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Tankageddon, Gleamhold tower defense, CyberManiac maze chase and Stitch Parade.",
+      "h1": "Android games: trivia, mahjong, tank shooter, tower defense, maze chase and cross-stitch",
+      "intro": "Six games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase and a cozy cross-stitch puzzle. Knowdrop, Mahjong365 and Tankageddon can be played without an internet connection and without an account. Stitch Parade is coming soon to Google Play. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
       "faq": [
         {
           "q": "Which of these games work offline?",
-          "a": "All three. Knowdrop and Mahjong365 play offline, and the whole Tankageddon campaign plays without internet. Knowdrop's friends, leaderboards and live parties need a connection."
+          "a": "Knowdrop and Mahjong365 play offline, and the whole Tankageddon campaign plays without internet. Knowdrop's friends, leaderboards and live parties need a connection. For Gleamhold, CyberManiac and Stitch Parade, ads and purchases need a connection, and each game's own page says more."
         },
         {
           "q": "Are they free?",
-          "a": "Yes, all three are free to start. Knowdrop and Tankageddon show a small banner ad and Mahjong365 shows one small banner with no pop-up ads. A purchase removes the ads in each: Knowdrop offers Remove ads forever, Mahjong365 a lifetime Premium and Tankageddon a one-time Premium."
+          "a": "Yes, all six are free to start. Knowdrop, Tankageddon and CyberManiac show a banner ad, Mahjong365 shows one small banner with no pop-up ads, Gleamhold shows a banner on menus and end screens only, and Stitch Parade shows ads on menus and result screens. A purchase removes the ads in each. Gleamhold and CyberManiac also offer a video ad that you start yourself."
         },
         {
           "q": "Do I need an account?",
-          "a": "No. Mahjong365 and Tankageddon need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
+          "a": "No. Mahjong365, Tankageddon, Gleamhold, CyberManiac and Stitch Parade need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
+        },
+        {
+          "q": "Is Stitch Parade out yet?",
+          "a": "Not yet. Its website is live and its Google Play listing is coming soon. This page will show the Google Play button when it is released."
         },
         {
           "q": "Which one should I start with?",
-          "a": "Start with Knowdrop for a daily habit or a quiz night with friends, Mahjong365 for a calm puzzle with large tiles, and Tankageddon for arcade action with boss fights."
+          "a": "Start with Knowdrop for a daily habit or a quiz night with friends, Mahjong365 for a calm puzzle with large tiles, Tankageddon for arcade action with boss fights, Gleamhold for tower defense that plays itself while you plan, CyberManiac for a fast maze chase with upgrades and Stitch Parade for a cozy puzzle."
         }
       ]
     },
@@ -128,7 +132,10 @@
       "descriptor": "daily trivia quiz",
       "category": "games",
       "package": "com.kalmarium.quizdrop",
-      "appStore": {"id": "6840039359", "url": "https://apps.apple.com/app/id6840039359"},
+      "appStore": {
+        "id": "6840039359",
+        "url": "https://apps.apple.com/app/id6840039359"
+      },
       "site": "https://knowdrop.kalmarium.com/",
       "hook": "A fresh Daily Drop of 10 fact-checked questions every day, plus picture rounds and friend battles",
       "bullets": [
@@ -175,7 +182,10 @@
       "descriptor": "daily mahjong solitaire",
       "category": "games",
       "package": "com.kalmarium.mahjong365",
-      "appStore": {"id": "6840308458", "url": "https://apps.apple.com/app/id6840308458"},
+      "appStore": {
+        "id": "6840308458",
+        "url": "https://apps.apple.com/app/id6840308458"
+      },
       "site": "https://mahjong365.kalmarium.com/",
       "hook": "Calm mahjong solitaire with a new level for every day of the year, large tiles and no pop-up ads",
       "bullets": [
@@ -253,6 +263,109 @@
       "youtube": ""
     },
     {
+      "id": "gleamhold",
+      "name": "Gleamhold",
+      "descriptor": "idle tower defense",
+      "category": "games",
+      "package": "com.kalmarium.gleamhold",
+      "site": "https://gleamhold.kalmarium.com/",
+      "hook": "Defend a glowing citadel on floating islands: 99 levels, an endless island, no ads during a level",
+      "bullets": [
+        "99 levels in 10 worlds, plus two endless 99-wave maps",
+        "Turrets fire on their own; you build, upgrade and pick perks",
+        "Banner on menus only, never during a level; no account"
+      ],
+      "audience": "Tower defense and idle game fans",
+      "price": "Free, with ads on menus only; optional one-time purchases remove them",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#d99a1e",
+      "long": "Gleamhold is a 3D idle tower defense on floating low-poly islands. A glowing citadel sits in the middle, enemies march in along several paths, and your turrets fire on their own. You decide what to build and upgrade, pick one of three perks between waves and spend permanent upgrades between runs. There are 99 levels in 10 worlds, each with a boss, and two endless maps with 99 waves where you can build anywhere on free ground. Turrets show their damage per second above them. Ads never appear during a level, and the citadel keeps earning coins, up to a cap, while the app is closed. Some artwork is AI-generated.",
+      "who": "Players who like tower defense with real choices but without timers, energy bars or paywalls in front of levels.",
+      "pick": "Gleamhold for tower defense that plays itself while you plan.",
+      "alt": {
+        "icon": "Gleamhold app icon",
+        "tile": "Gleamhold title beside a floating low-poly island with a glowing citadel, turrets and marching enemies",
+        "shots": [
+          "A Gleamhold battle on a floating island with the wave counter and coin total on top",
+          "The build menu in Gleamhold offering a Bolt Tower for 40 gold",
+          "The Gleamhold upgrades screen listing turret damage, fire rate, range and critical hits"
+        ]
+      },
+      "aiArt": true
+    },
+    {
+      "id": "cybermaniac",
+      "name": "CyberManiac",
+      "descriptor": "3D maze chase",
+      "category": "games",
+      "package": "com.kalmarium.cybermaniac",
+      "site": "https://cybermaniac.kalmarium.com/",
+      "hook": "Guide a chrome droid up a 99-floor sci-fi tower and outsmart the security daemons",
+      "bullets": [
+        "99 floors, each its own maze with its own enemies",
+        "Eight Rule Chip upgrades, from a wrecking ball to a black hole",
+        "Swipe, D-pad, tilt, gamepad or TV remote; no account"
+      ],
+      "audience": "Arcade and maze chase fans, ages 13 and up",
+      "price": "Free, with ads; one-time purchase removes them",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#22b8d4",
+      "long": "CyberManiac is a 3D top-down maze chase set in a dark office tower with 99 floors. You guide a chrome droid through the corridors, collect every data bit on a floor to clear it, then find the lift and climb higher. Hunter drones, wraiths and glitch swarms patrol the floors, and each moves differently. Rule Chips change what the droid can do: curl into a wrecking ball, spin blades, open a black hole, phase through walls and more. Fog of war hides unexplored areas and some partitions can be smashed. You get five lives per game. It is for players aged 13 and over, with mild cartoon violence against robots. The key art is AI-generated.",
+      "who": "Players who like quick arcade runs, retro sound and a chase where you can turn the tables.",
+      "pick": "CyberManiac for a fast maze chase with upgrades.",
+      "alt": {
+        "icon": "CyberManiac app icon",
+        "tile": "CyberManiac title beside a glowing magma ball rolling through a dark neon tower corridor",
+        "shots": [
+          "A dark CyberManiac maze floor with the droid and red daemons and the line Outrun the security daemons",
+          "The droid curled into a glowing wrecking ball in CyberManiac with the line Roll Up. Wreck them.",
+          "Spinning blades around the droid in a CyberManiac corridor with the line Blades out. Cut through."
+        ]
+      },
+      "aiArt": true
+    },
+    {
+      "id": "stitch-parade",
+      "name": "Stitch Parade",
+      "descriptor": "cozy cross-stitch puzzle",
+      "category": "games",
+      "package": "com.kalmarium.stitchparade",
+      "site": "https://stitchparade.kalmarium.com/",
+      "comingSoon": true,
+      "hook": "Tap thread spools onto a conveyor belt and stitch cozy cross-stitch pictures; coming soon",
+      "bullets": [
+        "Daily stitch, a gallery, hint and shuffle boosters",
+        "Photo puzzles made on your phone; the photo is never uploaded",
+        "Ads on menus and result screens only; no account"
+      ],
+      "audience": "Puzzle fans who like calm, cozy games",
+      "price": "Free, with ads on menus; one-time purchase removes them",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#d9694a",
+      "long": "Stitch Parade is a cozy puzzle about thread and tiny crosses. A conveyor belt runs around a blank piece of cloth. Tap a spool and it rides the belt, sewing one cross every time it passes a stitch of its own colour. Choose which spool goes next and keep the waiting row from overflowing, because a full row loses the level. Pictures grow from small 8 by 8 designs to big 20 by 20 art, and every finished piece is kept in your gallery. A daily stitch gives everyone the same puzzle, and photo puzzles turn one of your own pictures into a level on your device. It is coming soon to Google Play. The pictures are AI-made and turned into patterns by us.",
+      "who": "Players who like a calm puzzle with a little planning and a pretty result.",
+      "pick": "Stitch Parade for a calm puzzle, once it is out.",
+      "alt": {
+        "icon": "Stitch Parade app icon",
+        "tile": "Stitch Parade title with colourful thread spools and cross-stitch pictures of a fox and a flower",
+        "shots": [
+          "The Stitch Parade home screen with a Play button, Daily stitch and Stitch your photo",
+          "A cross-stitch level with a conveyor belt around the cloth and thread spools below",
+          "A Stitch Parade picture half stitched with a waiting row of spools"
+        ]
+      },
+      "aiArt": true
+    },
+    {
       "id": "lingua-pairs",
       "name": "Lingua Pairs",
       "descriptor": "language memory game",
@@ -296,7 +409,11 @@
         "title": "Lingua Pairs: the memory game that teaches languages",
         "description": "A promo video for Lingua Pairs: flip two cards, match a word with its translation and get a photo card with the spoken word."
       },
-      "youtube": "MUHGI4thGqQ"
+      "youtube": "MUHGI4thGqQ",
+      "appStore": {
+        "id": "6840306898",
+        "url": "https://apps.apple.com/app/id6840306898"
+      }
     },
     {
       "id": "bilingua",
@@ -350,7 +467,10 @@
       "descriptor": "AI language tutor with a grammar map",
       "category": "learning",
       "package": "com.bilingua.tutor",
-      "appStore": {"id": "6843179348", "url": "https://apps.apple.com/app/id6843179348"},
+      "appStore": {
+        "id": "6843179348",
+        "url": "https://apps.apple.com/app/id6843179348"
+      },
       "site": "https://tutor.kalmarium.com/",
       "hook": "Shows which grammar rule you broke and why it exists, then brings it back just before you would forget it",
       "bullets": [
@@ -535,5 +655,284 @@
       "video": null,
       "youtube": ""
     }
-  ]
+  ],
+  "pages": [
+    {
+      "id": "offline-games",
+      "path": "/offline-android-games/",
+      "label": "Offline Android games",
+      "title": "Offline Android Games: Playable Without WiFi",
+      "description": "Android games that play without WiFi or mobile data: Tankageddon, Mahjong365 and Knowdrop, with what still needs a connection and what each one costs.",
+      "h1": "Offline Android games you can play without WiFi",
+      "lede": "Three games from Kalmarium Services work without a connection: a tank shooter with a full campaign, a calm mahjong solitaire and a daily trivia quiz. Here is what offline means for each one, and what still needs the internet.",
+      "apps": [
+        "tankageddon",
+        "mahjong365",
+        "knowdrop"
+      ],
+      "sections": [
+        {
+          "h": "What offline means here",
+          "p": [
+            "A game is offline when you can install it once and then play it on a plane, on a train through a tunnel or with mobile data switched off. For these three games that is true of the game itself: levels, progress and saves live on your phone. The first install still needs a connection, because it comes from Google Play or the App Store.",
+            "What can still need a connection is everything around the game. Ads load over the internet, so the small banner in the free versions only appears when you are online. Purchases are handled by the store and need a connection at the moment you buy. Features that involve other people, such as friends and live games, are online by nature."
+          ]
+        },
+        {
+          "h": "Tankageddon: an offline tank shooter",
+          "p": [
+            "[[tankageddon]] is a top-down shooter in which one tank faces an alien invasion. The whole campaign of 99 levels and 99 boss fights plays without internet, and progress stays on your device with no account. You drive with one thumb and aim and fire with the other, upgrade cannon, armour, shield and engine, and play day and night missions across 10 worlds. The free version shows a small banner, and a one-time Premium purchase removes it."
+          ]
+        },
+        {
+          "h": "Mahjong365: offline mahjong solitaire",
+          "p": [
+            "[[mahjong365]] is classic mahjong solitaire with a level for every day of the year, large tiles and no timer that makes you fail. It plays offline, with unlimited undo and a free shuffle. The Daily Challenge gives every player the same board. It shows one small banner and no pop-up ads, and an optional lifetime Premium purchase removes the banner."
+          ]
+        },
+        {
+          "h": "Knowdrop: a trivia quiz that works without a connection",
+          "p": [
+            "[[knowdrop]] gives you a Daily Drop of ten questions plus quick rounds in 13 categories, and the quiz plays offline. Online features, such as battling friends with a room code or QR code, leaderboards and live parties, need a connection. There are no lives, no energy and no waiting timers. The free version shows a small banner and a purchase removes ads."
+          ]
+        },
+        {
+          "h": "How to choose",
+          "p": [
+            "Pick Tankageddon if you want action and a long campaign, Mahjong365 if you want a quiet puzzle for the evening, and Knowdrop if you want a short daily habit. All three can be tried for free. We list only these three as offline games here because we have checked how each one behaves without a connection; our other games are described on the [games page](/games/)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do these games need WiFi to install?",
+          "a": "You need a connection once, to download the game from Google Play or the App Store. After that the games themselves play without WiFi or mobile data."
+        },
+        {
+          "q": "Will I see ads when I am offline?",
+          "a": "Ads are loaded from the internet, so in the free versions the banner usually does not appear while you are offline. A one-time purchase in each game removes ads for good."
+        },
+        {
+          "q": "Which offline game is best for a long trip?",
+          "a": "Tankageddon has the longest campaign, with 99 levels and 99 boss fights. Mahjong365 has a level for every day of the year, and Knowdrop has more than 12,000 questions."
+        },
+        {
+          "q": "Does Knowdrop work offline completely?",
+          "a": "The quiz plays offline. Battling friends, live parties and leaderboards need a connection."
+        },
+        {
+          "q": "Is progress saved if I play offline?",
+          "a": "Yes. Progress is stored on your device. Without an account, a lost or reset phone means lost progress, so keep that in mind when you change phones."
+        }
+      ]
+    },
+    {
+      "id": "language-apps",
+      "path": "/android-language-learning-apps/",
+      "label": "Language learning apps",
+      "title": "Learn Languages with Android Apps: Games, Books, Tutors",
+      "description": "Three ways to learn a language on Android: Lingua Pairs memory game for vocabulary, Bilingua for reading books, Bilingua Tutor for grammar. What each does and costs.",
+      "h1": "Learn languages with Android apps: a memory game, a book reader and a grammar tutor",
+      "lede": "Vocabulary, reading and grammar are three different jobs, and each of these apps does one of them. None needs an account or a subscription. Here is how they differ and which one fits what you want to practise.",
+      "apps": [
+        "lingua-pairs",
+        "bilingua",
+        "bilingua-tutor"
+      ],
+      "sections": [
+        {
+          "h": "Vocabulary: a memory game with photos",
+          "p": [
+            "[[lingua-pairs]] turns the classic memory card game into word practice. Instead of two identical cards you match a word with its translation. When you find a pair, the two cards merge into one picture card with a real photo, both words and the spoken pronunciation, so you see, read and hear the word together. You can pair any two of German, Spanish, French, Dutch, Hungarian and English, choose levels from A1 to C1 and eighteen categories, or import your own Anki decks and two-column word lists. Rounds are short, and you can play alone or at an online table with two to four friends. Word lists were created with AI help and checked automatically. It is free with a small banner, a one-time purchase removes it, and it is also on the App Store."
+          ]
+        },
+        {
+          "h": "Reading: a book reader with a translation under every sentence",
+          "p": [
+            "[[bilingua]] is for people who learn a language by reading. Open an EPUB or PDF of your own and each sentence appears with its translation directly underneath. Translation runs on your phone with offline packs for 59 languages, so it works without a connection. Long-press a word to see its meaning and the sentence it came from, save it, and review it in the built-in flashcards or send it to AnkiDroid. Books with DRM cannot be opened, and a scanned PDF without a text layer cannot be translated. There are no ads and no account. You can try everything for 14 days, then unlock once with a single payment."
+          ]
+        },
+        {
+          "h": "Grammar: a map of rules with an AI tutor",
+          "p": [
+            "[[bilingua-tutor]] shows which grammar rule you broke and why the rule exists, lets you drill it, and brings it back a few days later, just before you would forget it. The grammar map holds 343 hand-written rules for Dutch, German, Finnish, Hungarian and English, and it works offline. Lucy, an AI tutor, chats in the language you are learning and corrects one thing at a time. She is an AI and can be wrong, so her answers are labelled. The grammar map and reviews stay free, there are no ads, and the AI features need a one-time unlock after a 14-day trial on Android. It is also on the App Store."
+          ]
+        },
+        {
+          "h": "Which one should you start with?",
+          "p": [
+            "Start with Lingua Pairs if you want quick daily vocabulary practice and like games. Choose Bilingua if you already have books you want to read in the language. Choose Bilingua Tutor if grammar is what holds you back, in one of its five languages. They work well together: read a chapter in Bilingua, save the words you looked up and practise a few of them as pairs in Lingua Pairs. For Microsoft exam practice rather than languages, see [Prep 4 Cert on the learning page](/learning/#prep4cert)."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which app is best for learning vocabulary on Android?",
+          "a": "Lingua Pairs. You match a word with its translation and each pair becomes a photo card with the spoken word."
+        },
+        {
+          "q": "Can I learn a language by reading my own books?",
+          "a": "Yes, with Bilingua. It opens your own EPUB and PDF files and shows a translation under every sentence, with offline packs for 59 languages."
+        },
+        {
+          "q": "Which languages does Bilingua Tutor cover?",
+          "a": "Dutch, German, Finnish, Hungarian and English, with 343 hand-written grammar rules."
+        },
+        {
+          "q": "Do these apps need an account or subscription?",
+          "a": "No account for any of them, and no subscription. Lingua Pairs is free with a small banner that a one-time purchase removes. Bilingua and Bilingua Tutor have no ads."
+        },
+        {
+          "q": "Are the apps available on iPhone?",
+          "a": "Lingua Pairs and Bilingua Tutor are on the App Store as well as Google Play."
+        }
+      ]
+    },
+    {
+      "id": "wifi-tools",
+      "path": "/android-wifi-tools/",
+      "label": "WiFi tools",
+      "title": "WiFi Tools for Android: Analyzer, Heat Map and Scanner",
+      "description": "Find the best WiFi channel, map weak spots and scan your network with Ultimate Network Troubleshooter, plus Lazy Intercom for talking across the house on WiFi.",
+      "h1": "WiFi tools for Android: analyzer, heat map and network scanner",
+      "lede": "Slow WiFi usually has a cause you can measure: a crowded channel, a weak spot or an unexpected device. Ultimate Network Troubleshooter puts the checks in one Android app, and Lazy Intercom is a second WiFi-based app for families. Here is what each one does.",
+      "apps": [
+        "network-troubleshooter",
+        "lazy-intercom"
+      ],
+      "sections": [
+        {
+          "h": "Find the right channel with a WiFi analyzer",
+          "p": [
+            "[[network-troubleshooter]] starts with a plain-language view and an Advanced switch for dBm and channel widths. The channel analyzer covers the 2.4, 5 and 6 GHz bands, so you can see which channels your neighbours crowd and choose a quieter one for your router. A single network health score summarises how things look."
+          ]
+        },
+        {
+          "h": "Map weak spots with a walk-around heat map",
+          "p": [
+            "Its walk mode maps signal strength as you move around your home, which helps you find rooms where the signal drops. A speed test reports download, upload, ping and jitter, and a 4G and 5G antenna map covers mobile signal too. Use the heat map before you move a router or buy a repeater, so you know where the weak spots are."
+          ]
+        },
+        {
+          "h": "See what is on your network",
+          "p": [
+            "The scanner lists devices and open ports, and the network map saves as a PDF or a draw.io file. The app also includes iPerf3, DNS and Whois tools. Only scan networks you own or have permission to test: the scanners send packets to the hosts you choose. What the app measures stays on your phone, and there is no account. It is free with one small banner, and a one-time purchase removes it."
+          ]
+        },
+        {
+          "h": "A different WiFi job: Lazy Intercom",
+          "p": [
+            "[[lazy-intercom]] is not an analyzer. It turns the Android phones in your home into a voice intercom: install it on each family phone, join with a QR code, hold the button and speak. Messages are recorded clips, not live calls, and they travel directly between the phones over your home WiFi with no account or server of ours. It is Android only. It is a new app, so feedback from real households is welcome."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do I find the best WiFi channel on Android?",
+          "a": "Use a channel analyzer such as the one in Ultimate Network Troubleshooter. It shows which channels nearby networks use on 2.4, 5 and 6 GHz, so you can pick the least crowded one."
+        },
+        {
+          "q": "How do I find weak WiFi spots in my home?",
+          "a": "Use the walk mode in Ultimate Network Troubleshooter. It maps signal strength as you walk around, so you can see where the signal drops."
+        },
+        {
+          "q": "Is it legal to scan a network?",
+          "a": "Only scan networks you own or have permission to test. The device and port scanners send packets to the hosts you choose."
+        },
+        {
+          "q": "Does it need an account?",
+          "a": "No. Neither Ultimate Network Troubleshooter nor Lazy Intercom needs an account."
+        },
+        {
+          "q": "Does Lazy Intercom need internet?",
+          "a": "Not for messages. On your home WiFi the phones talk directly to each other. The free version shows one small banner that needs a connection to load."
+        }
+      ]
+    }
+  ],
+  "faqPage": {
+    "path": "/faq/",
+    "title": "Kalmarium Services: FAQ About Our Apps, Privacy and Ads",
+    "description": "Answers about Kalmarium Services and its apps: who we are, what the apps cost, ads, accounts, privacy, AI artwork, iPhone versions and how to contact us.",
+    "h1": "Kalmarium Services: frequently asked questions",
+    "lede": "Kalmarium Services is an independent studio in Almere, the Netherlands, that makes Android apps and games. These are the questions we hear most, with plain answers.",
+    "groups": [
+      {
+        "h": "About Kalmarium Services",
+        "faq": [
+          {
+            "q": "Who is Kalmarium Services?",
+            "a": "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands. We make Android apps and games and publish them on Google Play, and some of them are also on the Apple App Store."
+          },
+          {
+            "q": "What are the Kalmarium apps?",
+            "a": "Thirteen apps: six games (Knowdrop, Mahjong365, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Bilingua, Bilingua Tutor and Prep 4 Cert) and three tools (Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold). Stitch Parade is coming soon to Google Play."
+          },
+          {
+            "q": "Where can I find the apps?",
+            "a": "On our Google Play developer page and on this website. Knowdrop, Mahjong365, Lingua Pairs and Bilingua Tutor are also on the App Store for iPhone and iPad."
+          },
+          {
+            "q": "How do I contact Kalmarium Services?",
+            "a": "Email kalmariumservices@gmail.com for questions, bug reports, ideas or press requests."
+          }
+        ]
+      },
+      {
+        "h": "Price and ads",
+        "faq": [
+          {
+            "q": "Are the apps free?",
+            "a": "Most are free to start, with a small banner that a one-time purchase removes. Bilingua and Bilingua Tutor have no ads and a free trial or free core. Crack A Fold is a paid app with no ads. Each Google Play listing shows the price in your country."
+          },
+          {
+            "q": "Do the apps have ads?",
+            "a": "Some do. Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. Bilingua, Bilingua Tutor and Crack A Fold have no ads."
+          },
+          {
+            "q": "Do I have to subscribe?",
+            "a": "No. Twelve of the thirteen apps have no subscription. Knowdrop offers an optional Plus subscription that is never needed to play."
+          },
+          {
+            "q": "Do the apps contain in-app purchases?",
+            "a": "Many do, and every purchase is optional. Typical ones remove ads or unlock extras. Gleamhold also sells gem packs for convenience and cosmetics. What each purchase does is written on the app's website and its store page."
+          }
+        ]
+      },
+      {
+        "h": "Privacy and accounts",
+        "faq": [
+          {
+            "q": "Do I need an account?",
+            "a": "No app needs an account to start. Knowdrop creates a simple online account only if you pick a nickname for friends and leaderboards, with no email address or password."
+          },
+          {
+            "q": "What data do the apps collect?",
+            "a": "We run no analytics of our own in the apps. Apps that show ads use Google AdMob, which receives data such as an advertising ID and approximate location, after your consent where the law asks for it. Each app has its own privacy policy that lists exactly what applies to it."
+          },
+          {
+            "q": "Does this website track me?",
+            "a": "No cookies, no accounts and no third-party scripts. It counts page views with a cookie-free script that stores nothing on your device. See the privacy policy for details."
+          },
+          {
+            "q": "Is the artwork made by AI?",
+            "a": "Some of it is. We label AI-generated artwork on this site and in the store listings. The press page marks which apps use it."
+          }
+        ]
+      },
+      {
+        "h": "Platforms",
+        "faq": [
+          {
+            "q": "Are the apps available on iPhone?",
+            "a": "Four of them are: Knowdrop, Mahjong365, Lingua Pairs and Bilingua Tutor. The others are on Google Play."
+          },
+          {
+            "q": "Can I play without internet?",
+            "a": "Knowdrop, Mahjong365 and Tankageddon can be played offline. See the page on offline Android games for details."
+          }
+        ]
+      }
+    ]
+  }
 }

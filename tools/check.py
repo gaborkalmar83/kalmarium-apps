@@ -29,11 +29,14 @@ REPO = Path(__file__).resolve().parent.parent
 SITE = "https://apps.kalmarium.com"
 VISIT_SRC = "https://overwatch.kalmarium.com/h.js"
 ADS_LINE = "google.com, pub-6479185943494314, DIRECT, f08c47fec0942fa0"
+NEW_PAGES = {"faq/index.html": "/faq/", "offline-android-games/index.html": "/offline-android-games/",
+             "android-language-learning-apps/index.html": "/android-language-learning-apps/",
+             "android-wifi-tools/index.html": "/android-wifi-tools/"}
 PAGES = ["index.html", "games/index.html", "learning/index.html", "tools/index.html", "about/index.html", "press/index.html",
-         "privacy-policy.html", "404.html"]
+         "privacy-policy.html", "404.html"] + list(NEW_PAGES)
 CAT_PAGES = {"games": "games/index.html", "learning": "learning/index.html", "tools": "tools/index.html"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
-BUDGET = {"css": 14 * 1024, "js": 3 * 1024, "html": 40 * 1024, "icon": 12 * 1024, "tile": 60 * 1024,
+BUDGET = {"css": 14 * 1024, "js": 3 * 1024, "html": 56 * 1024, "icon": 12 * 1024, "tile": 60 * 1024,
           "shot": 25 * 1024, "poster": 45 * 1024, "video": 2500 * 1024, "og": 150 * 1024, "first_view": 450 * 1024}
 TEXT_EXT = {".html", ".css", ".js", ".json", ".txt", ".md", ".xml", ".svg", ".py", ".csv", ".webmanifest"}
 SKIP_DIRS = {".git", "node_modules", "__pycache__"}
@@ -256,8 +259,8 @@ def test_static_files(root, data):
         bad.append("sitemap.xml missing")
     else:
         locs = re.findall(r"<loc>([^<]+)</loc>", sm.read_text())
-        want = [SITE + "/", SITE + "/games/", SITE + "/learning/", SITE + "/tools/", SITE + "/about/", SITE + "/press/",
-                SITE + "/privacy-policy.html"]
+        want = [SITE + "/", SITE + "/games/", SITE + "/learning/", SITE + "/tools/", SITE + "/about/", SITE + "/press/"] \
+            + [SITE + p for p in NEW_PAGES.values()] + [SITE + "/privacy-policy.html"]
         if locs != want:
             bad.append("sitemap.xml lists %s, expected %s" % (locs, want))
         if not re.search(r"<lastmod>\d{4}-\d\d-\d\d</lastmod>", sm.read_text()):
@@ -436,6 +439,8 @@ def test_links(root, data, docs):
                 bad.append("%s: %s -> no #%s in target" % (rel, url, frag))
     home_pk = {pkg for r, pkg in seen_play if r == "index.html"}
     for pkg, a in pk.items():
+        if a.get("comingSoon"):
+            continue  # no Google Play listing yet: the pages show "Coming soon" text
         if pkg not in home_pk:
             bad.append("home page has no Play link for %s" % a["name"])
         for rel in [CAT_PAGES.get(a["category"])]:
@@ -462,7 +467,7 @@ def test_jsonld(root, data, docs):
     apps_by_cat = {}
     for a in data["apps"]:
         apps_by_cat.setdefault(a["category"], []).append(a)
-    for rel in ["index.html"] + list(CAT_PAGES.values()) + ["about/index.html", "press/index.html", "privacy-policy.html"]:
+    for rel in ["index.html"] + list(CAT_PAGES.values()) + ["about/index.html", "press/index.html", "privacy-policy.html"] + list(NEW_PAGES):
         d = docs.get(rel)
         if d is None:
             continue
@@ -519,14 +524,14 @@ def test_jsonld(root, data, docs):
             if cu.startswith(SITE) and not (root / cu[len(SITE) + 1:]).is_file():
                 bad.append("%s: VideoObject file missing %s" % (rel, cu))
         faqs = types.get("FAQPage", [])
-        if rel in CAT_PAGES.values():
+        if rel in CAT_PAGES.values() or rel in NEW_PAGES:
             for f in faqs:
                 for q in f.get("mainEntity", []):
                     if q["name"] not in d.visible:
                         bad.append("%s: FAQ question not shown on the page: %s" % (rel, q["name"][:50]))
         elif faqs:
             bad.append("%s: FAQPage without visible FAQ" % rel)
-    ok_or_fail("T04", bad, "JSON-LD parses; ItemList 10/3/4/3; no rating or count fields; VideoObject only for self-hosted clips; FAQ matches visible text")
+    ok_or_fail("T04", bad, "JSON-LD parses; ItemList per page; no rating or count fields; VideoObject only for self-hosted clips; FAQ matches visible text")
 
 
 def test_hue(root):
@@ -651,7 +656,7 @@ def test_weight(root, data, docs):
 
     need("assets/site.css", BUDGET["css"], "CSS 14 KB")
     need("assets/site.js", BUDGET["js"], "JS 3 KB")
-    html_n = need("index.html", BUDGET["html"], "HTML 40 KB")
+    html_n = need("index.html", BUDGET["html"], "HTML 56 KB")
     for rel in PAGES:
         n = fsize(root, rel)
         if n and n > BUDGET["html"]:
@@ -767,6 +772,7 @@ def test_head(root, data, docs):
     expected = {"index.html": "/", "games/index.html": "/games/", "learning/index.html": "/learning/",
                 "tools/index.html": "/tools/", "about/index.html": "/about/", "press/index.html": "/press/",
                 "privacy-policy.html": "/privacy-policy.html", "404.html": "/404.html"}
+    expected.update(NEW_PAGES)
     for rel, path in expected.items():
         d = docs.get(rel)
         if d is None:
@@ -951,7 +957,8 @@ def test_live(root, data, docs):
     links = []
     for a in data["apps"]:
         links.append((a["name"] + " site", a["site"], None))
-        links.append((a["name"] + " Play", "https://play.google.com/store/apps/details?id=%s&hl=en" % a["package"], a["package"]))
+        if not a.get("comingSoon"):
+            links.append((a["name"] + " Play", "https://play.google.com/store/apps/details?id=%s&hl=en" % a["package"], a["package"]))
         if (a.get("appStore") or {}).get("url"):
             links.append((a["name"] + " App Store", a["appStore"]["url"], None))
     links.append(("Play developer page", data["site"]["playDeveloper"], None))

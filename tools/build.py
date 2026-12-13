@@ -28,13 +28,13 @@ OG_W, OG_H = 1200, 630
 # Title (25-65 chars) and description (70-170 chars) per page, from docs/PLAN.md section D.
 SEO = {
     "home": ("Kalmarium Apps: Android Apps and Games by Kalmarium Services",
-             "Ten Android apps and games by Kalmarium Services of Almere, the Netherlands: trivia, mahjong, a tank shooter, language learning, exam practice, network tools."),
+             "Thirteen Android apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice and network tools."),
     "about": ("About Kalmarium Services: Android Apps from the Netherlands",
               "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands, making Android apps and games for Google Play. Company facts and contact."),
     "press": ("Kalmarium Apps Press Kit: Icons, Screenshots and Facts",
-              "Press kit for the ten apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
+              "Press kit for the thirteen apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
     "games": ("Android Games by Kalmarium: Trivia, Mahjong, Tank Shooter",
-              "Three Android games you can play offline: Knowdrop trivia quiz, Mahjong365 solitaire and Tankageddon, a tank shooter with 99 boss fights."),
+              "Six Android games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Tankageddon, Gleamhold tower defense, CyberManiac maze chase and Stitch Parade."),
     "learning": ("Learning Apps for Android: Languages, Grammar, Microsoft Exams",
                  "Learn words with Lingua Pairs, read books with Bilingua, study grammar with Bilingua Tutor and practise for 47 Microsoft exams with Prep 4 Cert."),
     "tools": ("Android Tools and Fun: WiFi Analyzer, Intercom, Fold Prank",
@@ -76,6 +76,8 @@ class Site:
             c["label"] = c.get("name") or c["title"]
             c["seo_title"] = c["title"] if "name" in c else None
             c["seo_desc"] = c.get("description")
+        self.pages = data.get("pages", [])
+        self.faqpage = data["faqPage"]
         self.apps = data["apps"]
         self.byid = {a["id"]: a for a in self.apps}
         # Display order follows the category order, then the app order inside the file.
@@ -273,6 +275,9 @@ def footer(s, page):
         for a in s.apps)
     browse = ['<li><a href="/">All apps</a></li>']
     browse += ['<li><a href="%s">%s</a></li>' % (E(c["path"]), E(c["label"])) for c in s.cats]
+    for pg in s.pages:
+        browse.append('<li><a href="%s">%s</a></li>' % (E(pg["path"]), E(pg["label"])))
+    browse.append('<li><a href="%s">FAQ</a></li>' % E(s.faqpage["path"]))
     browse.append('<li><a href="/about/">About</a></li>')
     browse.append('<li><a href="/press/">Press kit</a></li>')
     kal = ['<li><a href="%s">Google Play developer page</a></li>' % E(s.site["playDeveloper"]),
@@ -335,6 +340,10 @@ def media_block(s, a, tall_ok=True):
 
 
 def buttons(s, a, medium):
+    if a.get("comingSoon"):
+        return ('<div class="btns"><span class="btn alt" role="note">Coming soon to Google Play</span>'
+                '<a class="btn alt" href="%s" aria-label="More about %s on its own website">More about %s</a></div>'
+                % (E(s.sitelink(a, medium)), E(a["name"]), E(a["name"])))
     return (
         '<div class="btns">'
         '<a class="play-badge" href="%s" rel="noopener" aria-label="Get it on Google Play: %s">'
@@ -417,7 +426,8 @@ def first_sentence(text):
     return m.group(1) if m else text.strip()
 
 
-NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}
+NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten",
+       11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen", 15: "fifteen"}
 NOUN = {"games": "games", "learning": "learning apps", "tools": "tools"}
 
 
@@ -428,8 +438,10 @@ def lede(s):
         if k:
             parts.append("%s %s" % (NUM.get(k, k), NOUN.get(c["id"], c["label"].lower())))
     listing = ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
-    return "%s small Android apps from one independent studio in the Netherlands: %s, all on Google Play." % (
-        str(NUM.get(s.total, s.total)).capitalize(), listing)
+    soon = len([a for a in s.apps if a.get("comingSoon")])
+    tail = "all on Google Play" if not soon else "%s on Google Play and %s coming soon" % (NUM.get(s.total - soon, s.total - soon), NUM.get(soon, soon))
+    return "%s small Android apps from one independent studio in the Netherlands: %s, %s." % (
+        str(NUM.get(s.total, s.total)).capitalize(), listing, tail)
 
 
 def about_html(s, home=True):
@@ -564,8 +576,9 @@ def page_about(s):
     paras = about_html(s, home=False)
     rows = "".join(
         '<tr><th scope="row"><a href="%s">%s</a></th><td data-l="What it does">%s</td><td data-l="Price">%s</td>'
-        '<td data-l="Links"><a href="%s">Website</a> &middot; <a href="%s" rel="noopener">Google Play</a></td></tr>'
-        % (E(s.sitelink(a, "about")), E(a["name"]), E(a["hook"]), E(a["price"]), E(s.sitelink(a, "about")), E(s.play(a, "about")))
+        '<td data-l="Links"><a href="%s">Website</a> &middot; %s</td></tr>'
+        % (E(s.sitelink(a, "about")), E(a["name"]), E(a["hook"]), E(a["price"]), E(s.sitelink(a, "about")),
+           "Google Play coming soon" if a.get("comingSoon") else '<a href="%s" rel="noopener">Google Play</a>' % E(s.play(a, "about")))
         for a in s.apps)
     facts = site.get("howWeBuild", [])
     how = "".join("<li><b>%s.</b> %s</li>" % (E(f["title"]), E(f["text"])) for f in facts)
@@ -580,15 +593,15 @@ def page_about(s):
     ai = E(site.get("aiNote") or "Some artwork on this site is AI-generated.")
     main = (
         '<div class="wrap phead">\n%s\n<h1>About Kalmarium Services</h1>\n'
-        '<p class="lede">An independent Android studio in Almere, the Netherlands, with ten apps and games on Google Play.</p>\n</div>\n'
+        '<p class="lede">An independent Android studio in Almere, the Netherlands, with %s apps and games.</p>\n</div>\n'
         '<div class="wrap doc wide">\n<h2>Who we are</h2>\n%s\n'
-        '<h2>The ten apps</h2>\n<table class="tbl"><thead><tr><th scope="col">App</th><th scope="col">What it does</th>'
+        '<h2>The %s apps</h2>\n<table class="tbl"><thead><tr><th scope="col">App</th><th scope="col">What it does</th>'
         '<th scope="col">Price</th><th scope="col">Links</th></tr></thead><tbody>%s</tbody></table>\n'
         '<h2>How we build</h2>\n<ul class="pts">%s</ul>\n'
         '<h2>Company facts</h2>\n%s\n'
         '<h2>Privacy and AI</h2>\n<p>Each app has its own privacy policy on its own website. This website has a short '
         '<a href="/privacy-policy.html">privacy policy</a> of its own. %s We mark the apps with AI-generated artwork on the <a href="/press/">press page</a>.</p>\n</div>'
-        % (crumbs("About"), paras, rows, how, co, ai))
+        % (crumbs("About"), NUM.get(s.total, s.total), paras, NUM.get(s.total, s.total), rows, how, co, ai))
     graph = [ld_org(s), ld_website(s),
              {"@type": "AboutPage", "@id": s.url + "/about/#page", "url": s.url + "/about/", "name": title,
               "isPartOf": {"@id": s.url + "/#website"}, "about": {"@id": s.url + "/#org"}, "inLanguage": "en"},
@@ -626,9 +639,9 @@ def page_press(s):
         spec = "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (k, v)
                        for k, v in (("Platform", s.platforms(a)), ("Price", E(a["price"])), ("For", E(a["audience"]))))
         spec += ('<div><dt>Package</dt><dd>%s</dd></div><div><dt>Site</dt><dd><a href="%s">%s</a></dd></div>'
-                 '<div><dt>Play</dt><dd><a href="%s" rel="noopener">%s on Google Play</a></dd></div>'
+                 '<div><dt>Play</dt><dd>%s</dd></div>'
                  % (E(a["package"]), E(s.sitelink(a, "press")), E(a["site"].replace("https://", "").rstrip("/")),
-                    E(s.play(a, "press")), E(a["name"])))
+                    "Coming soon" if a.get("comingSoon") else '<a href="%s" rel="noopener">%s on Google Play</a>' % (E(s.play(a, "press")), E(a["name"]))))
         if s.appstore(a):
             spec += '<div><dt>App Store</dt><dd><a href="%s" rel="noopener">%s on the App Store</a></dd></div>' % (E(s.appstore(a)), E(a["name"]))
         if a.get("aiArt"):
@@ -648,7 +661,7 @@ def page_press(s):
         % (kb(fsz(s, "brand/dev-icon-512.png")), kb(fsz(s, "brand/play-header-4096x2304.jpg")), kb(fsz(s, "assets/logo.svg"))))
     main = (
         '<div class="wrap phead">\n%s\n<h1>Press kit</h1>\n'
-        '<p class="lede">Icons, screenshots and plain facts for the ten apps by Kalmarium Services, all on Google Play and some also on the App Store. Free to use in articles and reviews about the apps. '
+        '<p class="lede">Icons, screenshots and plain facts for the thirteen apps by Kalmarium Services, on Google Play (Stitch Parade is coming soon) and some also on the App Store. Free to use in articles and reviews about the apps. '
         'Please do not alter the icons. There are no ratings or download numbers here because we do not publish any.</p>\n</div>\n'
         '<div class="wrap">\n<section class="deep" aria-labelledby="dev-h">\n<h2 id="dev-h">Kalmarium Services</h2>\n'
         '<p class="hook">Independent studio in %s, the Netherlands. Apps and games for Android, published on Google Play.</p>\n%s\n'
@@ -659,6 +672,60 @@ def page_press(s):
               "isPartOf": {"@id": s.url + "/#website"}, "about": {"@id": s.url + "/#org"}, "inLanguage": "en"},
              crumb_ld(s, "Press kit", "/press/")]
     return page_shell(s, "press", title, desc, "/press/", main, graph)
+
+
+def faq_ld(pageurl, faq):
+    return {"@type": "FAQPage", "@id": pageurl + "#faq", "mainEntity": [
+        {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]}
+
+
+def para_html(s, text):
+    """Escape a paragraph; [[app-id]] becomes a link to the app's own site, [text](/path/) an internal link."""
+    out = E(text)
+    out = re.sub(r"\[\[([a-z0-9-]+)\]\]", lambda m: '<a href="%s">%s</a>' % (E(s.sitelink(s.byid[m.group(1)], "guide")), E(s.byid[m.group(1)]["name"])), out)
+    out = re.sub(r"\[([^\]]+)\]\((/[^)]*)\)", lambda m: '<a href="%s">%s</a>' % (m.group(2), m.group(1)), out)
+    return out
+
+
+def page_topic(s, pg):
+    sections = "".join("<h2>%s</h2>\n%s\n" % (E(sec["h"]), "\n".join("<p>%s</p>" % para_html(s, p) for p in sec["p"]))
+                       for sec in pg["sections"])
+    rows = []
+    for aid in pg["apps"]:
+        a = s.byid[aid]
+        rows.append('<article class="deep" aria-label="%s" style="--a:%s"><p class="hook"><b>%s</b> - %s</p>%s</article>'
+                    % (E(a["name"]), E(a["accent"]), E(a["name"]), E(a["hook"]), buttons(s, a, "guide")))
+    faq = "".join("<h3>%s</h3>\n<p>%s</p>\n" % (E(f["q"]), E(f["a"])) for f in pg["faq"])
+    others = " &middot; ".join('<a href="%s">%s</a>' % (E(o["path"]), E(o["label"])) for o in s.pages if o["id"] != pg["id"])
+    main = (
+        '<div class="wrap phead">\n%s\n<h1>%s</h1>\n<p class="lede">%s</p>\n</div>\n'
+        '<div class="wrap doc">\n%s<h2>Get the apps</h2>\n%s\n<h2>Frequently asked questions</h2>\n%s'
+        '<p class="others">More: %s &middot; <a href="%s">FAQ</a> &middot; <a href="/">All apps</a></p>\n</div>'
+        % (crumbs(pg["label"]), E(pg["h1"]), E(pg["lede"]), sections, "\n".join(rows), faq, others, E(s.faqpage["path"])))
+    pageurl = s.url + pg["path"]
+    graph = [ld_org(s), ld_website(s), crumb_ld(s, pg["label"], pg["path"]),
+             {"@type": "WebPage", "@id": pageurl + "#page", "url": pageurl, "name": pg["title"],
+              "isPartOf": {"@id": s.url + "/#website"}, "about": {"@id": s.url + "/#org"}, "inLanguage": "en"},
+             faq_ld(pageurl, pg["faq"])]
+    return page_shell(s, "guide", pg["title"], pg["description"], pg["path"], main, graph)
+
+
+def page_faq(s):
+    f = s.faqpage
+    groups = "".join("<h2>%s</h2>\n%s" % (E(g["h"]), "".join("<h3>%s</h3>\n<p>%s</p>\n" % (E(q["q"]), E(q["a"])) for q in g["faq"]))
+                     for g in f["groups"])
+    allq = [q for g in f["groups"] for q in g["faq"]]
+    main = (
+        '<div class="wrap phead">\n%s\n<h1>%s</h1>\n<p class="lede">%s</p>\n</div>\n'
+        '<div class="wrap doc">\n%s<p>More about the studio on the <a href="/about/">About page</a>, the <a href="/press/">press kit</a> '
+        'and the <a href="/privacy-policy.html">privacy policy</a>. Email <a href="mailto:%s">%s</a>.</p>\n</div>'
+        % (crumbs("FAQ"), E(f["h1"]), E(f["lede"]), groups, E(s.site["email"]), E(s.site["email"])))
+    pageurl = s.url + f["path"]
+    graph = [ld_org(s), ld_website(s), crumb_ld(s, "FAQ", f["path"]),
+             {"@type": "WebPage", "@id": pageurl + "#page", "url": pageurl, "name": f["title"],
+              "isPartOf": {"@id": s.url + "/#website"}, "about": {"@id": s.url + "/#org"}, "inLanguage": "en"},
+             faq_ld(pageurl, allq)]
+    return page_shell(s, "faq", f["title"], f["description"], f["path"], main, graph)
 
 
 def page_privacy(s):
@@ -758,10 +825,17 @@ def main(argv=None):
                "privacy-policy.html": page_privacy(s), "404.html": page_404(s)}
     for c in s.cats:
         outputs[c["path"].strip("/") + "/index.html"] = page_category(s, c)
-    order = ["index.html"] + [c["path"].strip("/") + "/index.html" for c in s.cats] + ["about/index.html", "press/index.html", "privacy-policy.html"]
+    outputs[s.faqpage["path"].strip("/") + "/index.html"] = page_faq(s)
+    for pg in s.pages:
+        outputs[pg["path"].strip("/") + "/index.html"] = page_topic(s, pg)
+    order = ["index.html"] + [c["path"].strip("/") + "/index.html" for c in s.cats] + ["about/index.html", "press/index.html"] \
+        + [s.faqpage["path"].strip("/") + "/index.html"] + [pg["path"].strip("/") + "/index.html" for pg in s.pages] + ["privacy-policy.html"]
     urls = {"index.html": "/", "about/index.html": "/about/", "press/index.html": "/press/", "privacy-policy.html": "/privacy-policy.html"}
     for c in s.cats:
         urls[c["path"].strip("/") + "/index.html"] = c["path"]
+    urls[s.faqpage["path"].strip("/") + "/index.html"] = s.faqpage["path"]
+    for pg in s.pages:
+        urls[pg["path"].strip("/") + "/index.html"] = pg["path"]
     sm, ledger = sitemap(s, [(s.url + urls[r], outputs[r]) for r in order])
     outputs["sitemap.xml"] = sm
     outputs["data/lastmod.json"] = ledger
