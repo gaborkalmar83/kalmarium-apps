@@ -597,6 +597,10 @@
       "descriptor": "family intercom app",
       "category": "tools",
       "package": "com.kalmarium.lazyintercom",
+      "appStore": {
+        "id": "6846701653",
+        "url": "https://apps.apple.com/app/id6846701653"
+      },
       "site": "https://intercom.kalmarium.com/",
       "hook": "Hold a button, speak, and the family hears it, even with headphones in and the screen off",
       "bullets": [
