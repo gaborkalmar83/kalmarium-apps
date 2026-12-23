@@ -24,7 +24,7 @@
       },
       {
         "title": "Small ads only",
-        "text": "Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. A one-time purchase removes the ads. Bilingua, Bilingua Tutor and Crack A Fold have none."
+        "text": "Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. A one-time purchase removes the ads. Multilingual Reader, Bilingua Tutor and Crack A Fold have none."
       },
       {
         "title": "Prices stated up front",
@@ -71,17 +71,17 @@
       "name": "Learning",
       "path": "/learning/",
       "title": "Learning Apps for Android: Languages, Grammar, Microsoft Exams",
-      "description": "Learn words with Lingua Pairs, read books with Bilingua, study grammar with Bilingua Tutor and practise for 47 Microsoft exams with Prep 4 Cert.",
+      "description": "Learn words with Lingua Pairs, read books with Multilingual Reader, study grammar with Bilingua Tutor and practise for 47 Microsoft exams with Prep 4 Cert.",
       "h1": "Learning apps for Android: languages, grammar and Microsoft exams",
-      "intro": "Four apps for learning by doing. Lingua Pairs builds vocabulary with a memory game, Bilingua lets you read your own books with a translation under every sentence, Bilingua Tutor explains the grammar rule behind every mistake, and Prep 4 Cert prepares you for Microsoft certification exams with original practice questions. None of them needs an account or a subscription.",
+      "intro": "Four apps for learning by doing. Lingua Pairs builds vocabulary with a memory game, Multilingual Reader lets you read your own books with a translation under every sentence, Bilingua Tutor explains the grammar rule behind every mistake, and Prep 4 Cert prepares you for Microsoft certification exams with original practice questions. None of them needs an account or a subscription.",
       "faq": [
         {
           "q": "Which app is best for learning vocabulary?",
-          "a": "Lingua Pairs. You match a word with its translation, and each pair becomes a photo card with the spoken word. It covers German, Spanish, French, Dutch, Hungarian and English. Bilingua suits you better if you want to learn from real books."
+          "a": "Lingua Pairs. You match a word with its translation, and each pair becomes a photo card with the spoken word. It covers German, Spanish, French, Dutch, Hungarian and English. Multilingual Reader suits you better if you want to learn from real books."
         },
         {
           "q": "Can I read my own books in two languages?",
-          "a": "Yes, with Bilingua. It opens your own EPUB and PDF files and shows every sentence with its translation underneath. Offline translation packs cover 59 languages. Books with DRM cannot be opened, and a scanned PDF without a text layer cannot be translated."
+          "a": "Yes, with Multilingual Reader. It opens your own EPUB and PDF files and shows every sentence with its translation underneath. Offline translation packs cover 59 languages. Books with DRM cannot be opened, and a scanned PDF without a text layer cannot be translated."
         },
         {
           "q": "Is Prep 4 Cert an exam dump?",
@@ -89,11 +89,11 @@
         },
         {
           "q": "Do these apps need an account or a subscription?",
-          "a": "No account for any of them, and no subscription. Lingua Pairs and Prep 4 Cert are free with a small banner that a one-time purchase removes. Bilingua has no ads, a 14-day free trial and then one payment. Bilingua Tutor has no ads either: its grammar map and reviews stay free, and its AI features need a one-time unlock after a 14-day trial on Android."
+          "a": "No account for any of them, and no subscription. Lingua Pairs and Prep 4 Cert are free with a small banner that a one-time purchase removes. Multilingual Reader has no ads, a 14-day free trial and then one payment. Bilingua Tutor has no ads either: its grammar map and reviews stay free, and its AI features need a one-time unlock after a 14-day trial on Android."
         },
         {
           "q": "Which app is best for learning grammar?",
-          "a": "Bilingua Tutor. Its grammar map has 343 hand-written rules for Dutch, German, Finnish, Hungarian and English, each with the reason it exists, and Lucy, an AI tutor, corrects one thing at a time. Lucy is an AI and can be wrong. It is a separate app from Bilingua, the book reader, and it is also on the App Store."
+          "a": "Bilingua Tutor. Its grammar map has 343 hand-written rules for Dutch, German, Finnish, Hungarian and English, each with the reason it exists, and Lucy, an AI tutor, corrects one thing at a time. Lucy is an AI and can be wrong. It is a separate app from Multilingual Reader, the book reader, and it is also on the App Store."
         }
       ]
     },
@@ -425,7 +425,7 @@
     },
     {
       "id": "bilingua",
-      "name": "Bilingua",
+      "name": "Multilingual Reader",
       "descriptor": "bilingual book reader",
       "category": "learning",
       "package": "com.lingua.reader",
@@ -443,14 +443,14 @@
       "schemaType": "MobileApplication",
       "applicationCategory": "EducationalApplication",
       "accent": "#1a6b4b",
-      "long": "Bilingua is a book reader for people who learn a language by reading. Open any EPUB or PDF of your own and every sentence appears with its translation directly underneath, on its own line, on the same line or hidden until you tap. Translation runs on your phone with offline packs for 59 languages, so it works without a connection. Long-press a word to see its meaning and the sentence it came from, save it, and review it in the built-in flashcards or send it to AnkiDroid. No ads and no account, and no analytics or tracking software of our own. Try everything free for 14 days, then unlock once with a single payment. There is no subscription.",
+      "long": "Multilingual Reader is a book reader for people who learn a language by reading. Open any EPUB or PDF of your own and every sentence appears with its translation directly underneath, on its own line, on the same line or hidden until you tap. Translation runs on your phone with offline packs for 59 languages, so it works without a connection. Long-press a word to see its meaning and the sentence it came from, save it, and review it in the built-in flashcards or send it to AnkiDroid. No ads and no account, and no analytics or tracking software of our own. Try everything free for 14 days, then unlock once with a single payment. There is no subscription.",
       "who": "Language learners who read books and want translations and flashcards without leaving the page.",
-      "pick": "Bilingua to learn a language by reading your own books.",
+      "pick": "Multilingual Reader to learn a language by reading your own books.",
       "alt": {
-        "icon": "Bilingua app icon",
-        "tile": "Bilingua Reader with the line Every sentence, translated underneath and a phone showing an English book with Dutch translation",
+        "icon": "Multilingual Reader app icon",
+        "tile": "Multilingual Reader with the line Every sentence, translated underneath and a phone showing an English book with Dutch translation",
         "shots": [
-          "Bilingua showing an English book with the Dutch translation under each sentence",
+          "Multilingual Reader showing an English book with the Dutch translation under each sentence",
           "Word lookup sheet with the translation, the sentence and buttons to save the word",
           "A built-in flashcard with Again, Hard, Good and Easy buttons"
         ]
@@ -464,8 +464,8 @@
         "width": 1280,
         "height": 720,
         "bytes": 1225252,
-        "title": "Bilingua: read real books in the language you are learning",
-        "description": "A promo video for Bilingua: a translation under every sentence, word lookup, flashcards and offline translation."
+        "title": "Multilingual Reader: read real books in the language you are learning",
+        "description": "A promo video for Multilingual Reader: a translation under every sentence, word lookup, flashcards and offline translation."
       },
       "youtube": "ditH32F_NWM"
     },
@@ -495,7 +495,7 @@
       "accent": "#6fb36b",
       "long": "Most apps tell you a sentence is wrong. Bilingua Tutor shows you which rule you broke and why that rule exists, lets you drill it, and brings it back a few days later, just before you would forget it. The grammar map holds 343 hand-written rules for Dutch, German, Finnish, Hungarian and English, with colour-coded example sentences, and it works offline. Lucy, an AI tutor, chats in the language you are learning and corrects one thing at a time. She can run on your phone or use an AI provider you choose with your own key. There is no account and no ads. Lucy is an AI and can be wrong, so her answers are labelled.",
       "who": "Learners of Dutch, German, Finnish, Hungarian or English who want to understand why a rule exists, not just tap through exercises.",
-      "pick": "Bilingua Tutor to study grammar and practise with an AI tutor. Bilingua is the one for reading books.",
+      "pick": "Bilingua Tutor to study grammar and practise with an AI tutor. Multilingual Reader is the one for reading books.",
       "alt": {
         "icon": "Bilingua Tutor app icon",
         "tile": "Bilingua Tutor, an AI language tutor that explains why, beside two phone screens with a grammar rule and a chat with Lucy",
@@ -743,7 +743,7 @@
       "path": "/android-language-learning-apps/",
       "label": "Language learning apps",
       "title": "Learn Languages with Android Apps: Games, Books, Tutors",
-      "description": "Three ways to learn a language on Android: Lingua Pairs memory game for vocabulary, Bilingua for reading books, Bilingua Tutor for grammar. What each does and costs.",
+      "description": "Three ways to learn a language on Android: Lingua Pairs for vocabulary, Multilingual Reader for reading books, Bilingua Tutor for grammar. What each does and costs.",
       "h1": "Learn languages with Android apps: a memory game, a book reader and a grammar tutor",
       "lede": "Vocabulary, reading and grammar are three different jobs, and each of these apps does one of them. None needs an account or a subscription. Here is how they differ and which one fits what you want to practise.",
       "apps": [
@@ -773,7 +773,7 @@
         {
           "h": "Which one should you start with?",
           "p": [
-            "Start with Lingua Pairs if you want quick daily vocabulary practice and like games. Choose Bilingua if you already have books you want to read in the language. Choose Bilingua Tutor if grammar is what holds you back, in one of its five languages. They work well together: read a chapter in Bilingua, save the words you looked up and practise a few of them as pairs in Lingua Pairs. For Microsoft exam practice rather than languages, see [Prep 4 Cert on the learning page](/learning/#prep4cert)."
+            "Start with Lingua Pairs if you want quick daily vocabulary practice and like games. Choose Multilingual Reader if you already have books you want to read in the language. Choose Bilingua Tutor if grammar is what holds you back, in one of its five languages. They work well together: read a chapter in Multilingual Reader, save the words you looked up and practise a few of them as pairs in Lingua Pairs. For Microsoft exam practice rather than languages, see [Prep 4 Cert on the learning page](/learning/#prep4cert)."
           ]
         }
       ],
@@ -784,7 +784,7 @@
         },
         {
           "q": "Can I learn a language by reading my own books?",
-          "a": "Yes, with Bilingua. It opens your own EPUB and PDF files and shows a translation under every sentence, with offline packs for 59 languages."
+          "a": "Yes, with Multilingual Reader. It opens your own EPUB and PDF files and shows a translation under every sentence, with offline packs for 59 languages."
         },
         {
           "q": "Which languages does Bilingua Tutor cover?",
@@ -792,7 +792,7 @@
         },
         {
           "q": "Do these apps need an account or subscription?",
-          "a": "No account for any of them, and no subscription. Lingua Pairs is free with a small banner that a one-time purchase removes. Bilingua and Bilingua Tutor have no ads."
+          "a": "No account for any of them, and no subscription. Lingua Pairs is free with a small banner that a one-time purchase removes. Multilingual Reader and Bilingua Tutor have no ads."
         },
         {
           "q": "Are the apps available on iPhone?",
@@ -878,7 +878,7 @@
           },
           {
             "q": "What are the Kalmarium apps?",
-            "a": "Thirteen apps: six games (Knowdrop, Mahjong365, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Bilingua, Bilingua Tutor and Prep 4 Cert) and three tools (Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold). Stitch Parade is coming soon to Google Play."
+            "a": "Thirteen apps: six games (Knowdrop, Mahjong365, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Multilingual Reader, Bilingua Tutor and Prep 4 Cert) and three tools (Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold). Stitch Parade is coming soon to Google Play."
           },
           {
             "q": "Where can I find the apps?",
@@ -895,11 +895,11 @@
         "faq": [
           {
             "q": "Are the apps free?",
-            "a": "Most are free to start, with a small banner that a one-time purchase removes. Bilingua and Bilingua Tutor have no ads and a free trial or free core. Crack A Fold is a paid app with no ads. Each Google Play listing shows the price in your country."
+            "a": "Most are free to start, with a small banner that a one-time purchase removes. Multilingual Reader and Bilingua Tutor have no ads and a free trial or free core. Crack A Fold is a paid app with no ads. Each Google Play listing shows the price in your country."
           },
           {
             "q": "Do the apps have ads?",
-            "a": "Some do. Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. Bilingua, Bilingua Tutor and Crack A Fold have no ads."
+            "a": "Some do. Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. Multilingual Reader, Bilingua Tutor and Crack A Fold have no ads."
           },
           {
             "q": "Do I have to subscribe?",
