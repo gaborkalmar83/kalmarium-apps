@@ -9,10 +9,10 @@
     "country": "NL",
     "playDeveloper": "https://play.google.com/store/apps/developer?id=Kalmarium+Services",
     "youtubeChannel": "https://www.youtube.com/@kalmariumservices",
-    "homeTitle": "Kalmarium Apps: Android Apps and Games by Kalmarium Services",
-    "homeDescription": "Thirteen Android apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice and network tools.",
+    "homeTitle": "Kalmarium Apps: Android and iPhone Apps and Games",
+    "homeDescription": "Small apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice, home, travel and network tools.",
     "h1": "Android apps and games by Kalmarium",
-    "lead": "Thirteen small Android apps and games from Kalmarium Services, an independent studio in the Netherlands: six games, four learning apps and three tools. Twelve are on Google Play and Stitch Parade is coming soon. Knowdrop, Mahjong365, Lingua Pairs and Bilingua Tutor are also on the App Store for iPhone and iPad. Each page says plainly what it costs and what it does.",
+    "lead": "Small apps and games from Kalmarium Services, an independent studio in the Netherlands: puzzles and arcade games, apps for languages and exams, and tools for home, travel, work and hobbies. All are on Google Play, apart from Stitch Parade, which is coming soon. Many are also on the App Store for iPhone and iPad, and each app below shows the stores it is in. Each page says plainly what it costs and what it does.",
     "howWeBuild": [
       {
         "title": "No account to start",
@@ -20,18 +20,18 @@
       },
       {
         "title": "No forced subscription",
-        "text": "Twelve of the thirteen apps have no subscription. Knowdrop offers an optional Plus subscription, and it is never needed to play."
+        "text": "Most apps have no subscription. Where there is one, such as in Sawtally, Snag Heron, Litter Ribbon, Kinlantern, Tagfold, Pipwhistle and Knowdrop, a part of the app stays free and the store shows the price before you pay."
       },
       {
         "title": "Small ads only",
-        "text": "Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. A one-time purchase removes the ads. Multilingual Reader, Bilingua Tutor and Crack A Fold have none."
+        "text": "Where an app shows ads, they are small banners that stay out of the way. Pipwhistle can show an ad between rounds, and the few apps that offer a video ad only show it when you choose to watch. A purchase removes the ads. Many apps, such as Arbor, Sawtally and Kinlantern, have none."
       },
       {
         "title": "Prices stated up front",
         "text": "What is free, what costs money and what an ad-free purchase does is written on this site and on each Google Play listing."
       }
     ],
-    "about": "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands. We make Android apps and games and publish them on Google Play. Some are also on the Apple App Store. Questions, ideas or a mistake to report? Email kalmariumservices@gmail.com.",
+    "about": "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands. We make apps and games for Android, iPhone and iPad and publish them on Google Play and the Apple App Store. Questions, ideas or a mistake to report? Email kalmariumservices@gmail.com.",
     "aiNote": "Some artwork on this site is AI-generated."
   },
   "categories": [
@@ -39,22 +39,22 @@
       "id": "games",
       "name": "Games",
       "path": "/games/",
-      "title": "Android Games by Kalmarium: Trivia, Mahjong, Tank Shooter",
-      "description": "Six Android games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Tankageddon, Gleamhold tower defense, CyberManiac maze chase and Stitch Parade.",
-      "h1": "Android games: trivia, mahjong, tank shooter, tower defense, maze chase and cross-stitch",
-      "intro": "Six games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase and a cozy cross-stitch puzzle. Knowdrop, Mahjong365 and Tankageddon can be played without an internet connection and without an account. Stitch Parade is coming soon to Google Play. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
+      "title": "Games for Android and iPhone: Trivia, Mahjong, Dominoes",
+      "description": "Games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Pipwhistle dominoes, Tankageddon, Gleamhold tower defense, CyberManiac and Stitch Parade.",
+      "h1": "Games: trivia, mahjong, dominoes, tank shooter, tower defense, maze chase and cross-stitch",
+      "intro": "Seven games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, Mexican Train dominoes with a deal you can check, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase and a cozy cross-stitch puzzle. Knowdrop, Mahjong365, Pipwhistle and Tankageddon can be played without an internet connection and without an account. Stitch Parade is coming soon to Google Play. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
       "faq": [
         {
           "q": "Which of these games work offline?",
-          "a": "Knowdrop and Mahjong365 play offline, and the whole Tankageddon campaign plays without internet. Knowdrop's friends, leaderboards and live parties need a connection. For Gleamhold, CyberManiac and Stitch Parade, ads and purchases need a connection, and each game's own page says more."
+          "a": "Knowdrop, Mahjong365 and Pipwhistle play offline, and the whole Tankageddon campaign plays without internet. Knowdrop's friends, leaderboards and live parties need a connection. For Gleamhold, CyberManiac and Stitch Parade, ads and purchases need a connection, and each game's own page says more."
         },
         {
           "q": "Are they free?",
-          "a": "Yes, all six are free to start. Knowdrop, Tankageddon and CyberManiac show a banner ad, Mahjong365 shows one small banner with no pop-up ads, Gleamhold shows a banner on menus and end screens only, and Stitch Parade shows ads on menus and result screens. A purchase removes the ads in each. Gleamhold and CyberManiac also offer a video ad that you start yourself."
+          "a": "Yes, all seven are free to start. Knowdrop, Tankageddon and CyberManiac show a banner ad, Mahjong365 shows one small banner with no pop-up ads, Gleamhold shows a banner on menus and end screens only, Pipwhistle can show an ad between rounds, and Stitch Parade shows ads on menus and result screens. A purchase removes the ads in each. Gleamhold and CyberManiac also offer a video ad that you start yourself."
         },
         {
           "q": "Do I need an account?",
-          "a": "No. Mahjong365, Tankageddon, Gleamhold, CyberManiac and Stitch Parade need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
+          "a": "No. Mahjong365, Pipwhistle, Tankageddon, Gleamhold, CyberManiac and Stitch Parade need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
         },
         {
           "q": "Is Stitch Parade out yet?",
@@ -62,7 +62,7 @@
         },
         {
           "q": "Which one should I start with?",
-          "a": "Start with Knowdrop for a daily habit or a quiz night with friends, Mahjong365 for a calm puzzle with large tiles, Tankageddon for arcade action with boss fights, Gleamhold for tower defense that plays itself while you plan, CyberManiac for a fast maze chase with upgrades and Stitch Parade for a cozy puzzle."
+          "a": "Start with Knowdrop for a daily habit or a quiz night with friends, Mahjong365 for a calm puzzle with large tiles, Pipwhistle for Mexican Train dominoes, Tankageddon for arcade action with boss fights, Gleamhold for tower defense that plays itself while you plan, CyberManiac for a fast maze chase with upgrades and Stitch Parade for a cozy puzzle."
         }
       ]
     },
@@ -101,10 +101,10 @@
       "id": "tools",
       "name": "Tools and fun",
       "path": "/tools/",
-      "title": "Android Tools and Fun: WiFi Analyzer, Intercom, Fold Prank",
-      "description": "Ultimate Network Troubleshooter for WiFi and speed checks, Lazy Intercom for calling the family without shouting, and Crack A Fold, a prank for foldable phones.",
-      "h1": "Android tools and fun: WiFi analyzer, family intercom and a fold prank",
-      "intro": "Two practical apps and one joke. Ultimate Network Troubleshooter finds out what is wrong with your WiFi, Lazy Intercom turns your family's phones into a voice intercom, and Crack A Fold makes a foldable phone look broken for a moment. None of them needs an account.",
+      "title": "Tools for Android and iPhone: Home, Travel, WiFi, Hobbies",
+      "description": "Apps for a plywood cut list, a new home snag list, food allergy cards, a family binder, noise for sleep, mind-map tasks, WiFi checks, dogs and farm animals.",
+      "h1": "Tools and fun: home, travel, hobbies, WiFi and a fold prank",
+      "intro": "Practical apps that each do one job, and one joke. Plan plywood cuts with Sawtally, list the defects of a new home with Snag Heron, explain a food allergy abroad with Saylergy, make a family binder with Kinlantern, and sort your tasks on a mind map with Arbor. Color Noiser plays steady noise for sleep, Litter Ribbon and Tagfold keep records of puppies and farm animals, Ultimate Network Troubleshooter finds out what is wrong with your WiFi, Lazy Intercom turns your family's phones into a voice intercom, and Crack A Fold makes a foldable phone look broken for a moment. None of them needs an account.",
       "faq": [
         {
           "q": "Is it legal to scan a network with Ultimate Network Troubleshooter?",
@@ -112,7 +112,7 @@
         },
         {
           "q": "Does Lazy Intercom need internet?",
-          "a": "Not for messages. On your home WiFi the phones talk directly to each other, with no server of ours in between. The free version shows one small banner that needs a connection to load. It is Android only."
+          "a": "Not for messages. On your home WiFi the phones talk directly to each other, with no server of ours in between. The free version shows one small banner that needs a connection to load. The iPhone version joins a household that you set up on an Android phone."
         },
         {
           "q": "Does Crack A Fold damage my phone?",
@@ -121,6 +121,14 @@
         {
           "q": "What do these apps cost?",
           "a": "Ultimate Network Troubleshooter and Lazy Intercom are free with one small banner, and a one-time purchase removes it (EUR 1.99 for Lazy Intercom). Crack A Fold is a paid app, about EUR 1.99 and it varies by country, with no ads."
+        },
+        {
+          "q": "Which of these tools have no ads?",
+          "a": "Arbor, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold and Crack A Fold have no ads. Color Noiser, Ultimate Network Troubleshooter and Lazy Intercom show one small banner that a one-time purchase removes."
+        },
+        {
+          "q": "Where are my records kept?",
+          "a": "On your phone. Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern and Tagfold have no account and no server of ours, and what you type stays on the device until you share or export it."
         }
       ]
     }
@@ -374,6 +382,42 @@
       "aiArt": true
     },
     {
+      "id": "pipwhistle",
+      "name": "Pipwhistle",
+      "descriptor": "Mexican Train dominoes",
+      "category": "games",
+      "package": "com.kalmarium.pipwhistle",
+      "site": "https://pipwhistle.kalmarium.com/",
+      "hook": "Mexican Train dominoes with a deal you can check, big tiles and your own house rules",
+      "bullets": [
+        "Double 6, 9 and 12 sets, for 2 to 4 players",
+        "The shuffle is locked before you cut, so you can check it",
+        "Plays offline, against the computer or passing the phone"
+      ],
+      "audience": "Domino players who like large tiles",
+      "price": "Free, with an ad between rounds; Premium removes ads, by month, year or once",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#D9641E",
+      "long": "Pipwhistle is Mexican Train dominoes for one phone. Play against computer players that see only their own tiles, or pass the phone round the table. Before every round the shuffle is locked and you see its code, then you cut, and after the round you can check that nothing changed. Tiles come in three sizes, with coloured dots or plain numbers, and there is a high contrast table. Set your own rules for doubles, drawing and the first turn. A score pad helps when you play with real dominoes. It works without internet and needs no account.",
+      "who": "Families and solo players who know the game from the kitchen table, and anyone who needs big, clear tiles.",
+      "pick": "Pipwhistle for Mexican Train dominoes with big tiles.",
+      "alt": {
+        "icon": "Pipwhistle app icon",
+        "tile": "Pipwhistle title with domino tiles",
+        "shots": [
+          "The locked shuffle with its code, before you cut the tiles",
+          "A Mexican Train table with large domino tiles",
+          "New game settings with double 6, 9 and 12 sets"
+        ]
+      },
+      "aiArt": false,
+      "video": null,
+      "youtube": ""
+    },
+    {
       "id": "lingua-pairs",
       "name": "Lingua Pairs",
       "descriptor": "language memory game",
@@ -467,7 +511,11 @@
         "title": "Multilingual Reader: read real books in the language you are learning",
         "description": "A promo video for Multilingual Reader: a translation under every sentence, word lookup, flashcards and offline translation."
       },
-      "youtube": "ditH32F_NWM"
+      "youtube": "ditH32F_NWM",
+      "appStore": {
+        "id": "6840310734",
+        "url": "https://apps.apple.com/app/id6840310734"
+      }
     },
     {
       "id": "bilingua-tutor",
@@ -615,7 +663,7 @@
       "schemaType": "MobileApplication",
       "applicationCategory": "CommunicationApplication",
       "accent": "#E8553A",
-      "long": "Lazy Intercom turns the Android phones in your home into a voice intercom. Install it on each family phone, join with a QR code, then hold the button and speak. The other phones wake up, play a short sound and then your actual voice, even with the screen off and earbuds in,. If nobody taps Got it within 45 seconds, the message replays once, louder. Messages are encrypted end to end, travel directly between phones over your home WiFi and need no account or server of ours. It can also play on Google Cast, DLNA and Home Assistant speakers. It is Android only, and messages are recorded clips, not a live call.",
+      "long": "Lazy Intercom turns the Android phones in your home into a voice intercom. Install it on each family phone, join with a QR code, then hold the button and speak. The other phones wake up, play a short sound and then your actual voice, even with the screen off and earbuds in. If nobody taps Got it within 45 seconds, the message replays once, louder. Messages are encrypted end to end, travel directly between phones over your home WiFi and need no account or server of ours. It can also play on Google Cast, DLNA and Home Assistant speakers. Messages are recorded clips, not a live call. The iPhone version joins a household that you set up on an Android phone and works while the app is open on screen.",
       "who": "Households on one WiFi, especially with teens in headphones, several floors or a home office. It is a new app, so feedback from real households is welcome.",
       "pick": "Lazy Intercom to call the family without shouting.",
       "alt": {
@@ -664,6 +712,310 @@
         ]
       },
       "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "arbor",
+      "name": "Arbor",
+      "descriptor": "mind-map task manager",
+      "category": "tools",
+      "package": "com.kalmarium.arbor",
+      "appStore": {
+        "id": "6851099327",
+        "url": "https://apps.apple.com/app/id6851099327"
+      },
+      "site": "https://arbor.kalmarium.com/",
+      "hook": "Put tasks, notes and projects on a mind map, and see what is next in smart lists",
+      "bullets": [
+        "Drag a branch and everything on it moves along",
+        "Today, Upcoming, Deadlines and more smart lists",
+        "Board view, reminders, repeats and Markdown notes"
+      ],
+      "audience": "People who plan visually",
+      "price": "Free",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "BusinessApplication",
+      "accent": "#2F7D5B",
+      "long": "Arbor is a task manager that looks like a tree. Tasks, notes and subprojects sit on a canvas, and you drag them where they belong. Smart lists such as Today, Upcoming and Deadlines show what is next, and any workspace can also be a board with To do, In progress and Done. Notes support checklists, tables and photos. On Android you can also see your phone's calendars and connect Google Tasks or Microsoft 365 if you want. On iPhone everything stays on the device, without sync. No account with us is needed.",
+      "who": "Anyone whose projects do not fit in a flat list.",
+      "pick": "Arbor to plan tasks and projects on a mind map.",
+      "alt": {
+        "icon": "Arbor app icon",
+        "tile": "Arbor title with a mind map of tasks",
+        "shots": [
+          "The Arbor dashboard with today's tasks",
+          "The Arbor menu with coloured smart lists",
+          "An Arbor mind map with projects and tasks"
+        ]
+      },
+      "aiArt": false,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "color-noiser",
+      "name": "Color Noiser",
+      "descriptor": "noise generator for sleep and focus",
+      "category": "tools",
+      "package": "com.kalmarium.colornoiser",
+      "appStore": {
+        "id": "6851104469",
+        "url": "https://apps.apple.com/app/id6851104469"
+      },
+      "site": "https://colornoiser.kalmarium.com/",
+      "hook": "White, pink, brown, green, blue and grey noise, made live on your phone and never looping",
+      "bullets": [
+        "Blend two noise colours with one slider",
+        "Sleep timer from 15 minutes to 8 hours, with a slow fade",
+        "Plays with the screen off and without internet"
+      ],
+      "audience": "People who sleep or work better with steady sound",
+      "price": "Free, one small banner; a one-time purchase removes it",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "LifestyleApplication",
+      "accent": "#B8873B",
+      "long": "Color Noiser makes six colours of noise on your phone: white, pink, brown, green, blue and grey. The sound is generated live, so there is no recording that repeats. All colours have the same loudness, so switching never jumps. Blend any two with one slider, set a sleep timer that fades out slowly, and let it play with the screen off. Five looks, from dark obsidian to marble, suit a bedside table. It is a sound aid, not a medical device.",
+      "who": "Light sleepers, people in noisy offices and anyone who likes a steady sound in the background.",
+      "pick": "Color Noiser for brown, pink or white noise with a sleep timer.",
+      "alt": {
+        "icon": "Color Noiser app icon",
+        "tile": "Color Noiser title with a metal volume knob",
+        "shots": [
+          "Color Noiser playing brown noise in the Obsidian look",
+          "A blend of green and brown noise in the Forest look",
+          "Blue noise in the light Marble look"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "sawtally",
+      "name": "Sawtally",
+      "descriptor": "plywood cut list planner",
+      "category": "tools",
+      "package": "com.kalmarium.sawtally",
+      "appStore": {
+        "id": "6851409510",
+        "url": "https://apps.apple.com/app/id6851409510"
+      },
+      "site": "https://sawtally.kalmarium.com/",
+      "hook": "Turn a parts list into a plywood cutting plan, with every cut in order",
+      "bullets": [
+        "Inches with fractions to 1/32, feet or millimetres",
+        "Counts blade width, grain and edge trim",
+        "Shopping list, leftovers bin, PDF and CSV"
+      ],
+      "audience": "Woodworkers and home builders",
+      "price": "Free for one project with up to 10 parts; Pro per year or once",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "UtilitiesApplication",
+      "accent": "#C98A1B",
+      "long": "Sawtally plans how to cut plywood and boards. Type the parts, choose the wood, and it looks for a layout with little waste. Every cut runs from edge to edge, so a table saw, panel saw or track saw can make it. Blade width, grain direction and edge trim are part of the plan, and pieces you already have are used first. In the workshop you see one big number at a time and tick it off. A shopping list tells you how many sheets to buy. No account, no ads, and it works offline.",
+      "who": "Hobby woodworkers, cabinet makers and people who build their own shelves.",
+      "pick": "Sawtally to plan plywood cuts with little waste.",
+      "alt": {
+        "icon": "Sawtally app icon",
+        "tile": "Sawtally title with a sheet of plywood divided into parts",
+        "shots": [
+          "A finished cut plan for a bookcase",
+          "One cut at a time in big numbers",
+          "A shopping list with sheets, boards and prices"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "snag-heron",
+      "name": "Snag Heron",
+      "descriptor": "new home snag list",
+      "category": "tools",
+      "package": "com.kalmarium.snagheron",
+      "appStore": {
+        "id": "6851409017",
+        "url": "https://apps.apple.com/app/id6851409017"
+      },
+      "site": "https://snagheron.kalmarium.com/",
+      "hook": "Walk through your new home, photograph every defect and hand the builder one numbered report",
+      "bullets": [
+        "About 250 checks, sorted by room and trade",
+        "Photo, arrow and a few words in seconds",
+        "PDF report, follow-up visits and warranty dates"
+      ],
+      "audience": "Buyers of a new home",
+      "price": "Free for one home with 10 items; Home pass once or Pro per year",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "UtilitiesApplication",
+      "accent": "#C2410C",
+      "long": "Snag Heron helps you inspect a new home room by room. About 250 checks tell you what to look at and how to test it, and some change with your country: the United Kingdom, Ireland, the Netherlands or the United States. Take a photo of what is wrong, drag an arrow to it and add a few words. The app makes a numbered PDF report for the builder. Later you mark items as fixed, refused or open again, and the numbers never change. Homes, notes and photos stay on your phone.",
+      "who": "People who get the keys to a new home, and anyone who walks through a renovation with a list.",
+      "pick": "Snag Heron to list defects in a new home for the builder.",
+      "alt": {
+        "icon": "Snag Heron app icon",
+        "tile": "Snag Heron title with a heron next to a new home",
+        "shots": [
+          "A numbered snag list for a new home",
+          "A photo of a defect with an arrow",
+          "The PDF report for the builder"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "litter-ribbon",
+      "name": "Litter Ribbon",
+      "descriptor": "record book for dog breeders",
+      "category": "tools",
+      "package": "com.kalmarium.litterribbon",
+      "site": "https://litterribbon.kalmarium.com/",
+      "hook": "Weigh a whole litter with one thumb and see at once which puppy is not gaining",
+      "bullets": [
+        "The screen takes the colour of the puppy on the scale",
+        "Heats, due dates, care dates and reminders",
+        "Waiting list and notes for new families"
+      ],
+      "audience": "Small home dog breeders",
+      "price": "Free for one dog and one litter; Pro per month or year",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "UtilitiesApplication",
+      "accent": "#C8553D",
+      "long": "Litter Ribbon is a record book for people who breed dogs at home. Every puppy has a ribbon colour, and the screen turns that colour while you type its weight. The ribbons on the rack grow with the puppies, so you see the whole litter at a glance. When a puppy loses weight or stops gaining, the app says so and tells you to call your vet. It also keeps heats, matings, due dates, the birth log, care dates and the waiting list. Records stay on your phone. It does not replace a vet.",
+      "who": "Breeders with one or a few dogs who now use a notebook and a kitchen scale.",
+      "pick": "Litter Ribbon to keep puppy weights and litter records.",
+      "alt": {
+        "icon": "Litter Ribbon app icon",
+        "tile": "Litter Ribbon title with coloured puppy ribbons",
+        "shots": [
+          "Weighing a puppy with large number keys",
+          "A rack of ribbons that shows how each puppy grows",
+          "The due date window for a litter"
+        ]
+      },
+      "aiArt": false,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "saylergy",
+      "name": "Saylergy",
+      "descriptor": "food allergy travel cards",
+      "category": "tools",
+      "package": "com.kalmarium.saylergy",
+      "site": "https://saylergy.kalmarium.com/",
+      "hook": "Show the kitchen what you cannot eat, in 22 languages for 30 countries in Europe",
+      "bullets": [
+        "The 14 EU allergen groups plus single nuts and cereals",
+        "Questions the kitchen answers with one tap",
+        "Emergency card, printable PDF, works offline"
+      ],
+      "audience": "Travellers with a food allergy, coeliac disease or intolerance",
+      "price": "Paid once, no ads and no subscription",
+      "offerPrice": "9.99",
+      "offerCurrency": "USD",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "TravelApplication",
+      "accent": "#C62828",
+      "long": "Saylergy makes a clear card for food allergy, coeliac disease or food intolerance in the language of the country you are in. Each line is repeated in your own language, so you always know what it says. Tick your foods once and the card is ready for 30 countries in Europe. The kitchen can answer questions with one tap, and there is an emergency card with the number 112. The sentences are fixed and were translated and checked with software tools, not by human translators. The app cannot make food safe and gives no medical advice.",
+      "who": "People who eat out abroad with an allergy, and parents of a child with one.",
+      "pick": "Saylergy to explain a food allergy in restaurants abroad.",
+      "alt": {
+        "icon": "Saylergy app icon",
+        "tile": "Saylergy title with an allergy card",
+        "shots": [
+          "A food allergy card in Italian with English below",
+          "A question the kitchen answers with one tap",
+          "The emergency card in Spanish"
+        ]
+      },
+      "aiArt": false,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "kinlantern",
+      "name": "Kinlantern",
+      "descriptor": "family emergency binder",
+      "category": "tools",
+      "package": "com.kalmarium.kinlantern",
+      "site": "https://kinlantern.kalmarium.com/",
+      "hook": "Write down who to call, where things are and what the dog eats, for the day somebody needs it",
+      "bullets": [
+        "Short questions, ten sections, a few calm evenings",
+        "Lists for the first 24 hours and the first month",
+        "Print it, or lock it in an encrypted file"
+      ],
+      "audience": "Families who want their affairs in order",
+      "price": "Free for two sections; all ten per year or once",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "LifestyleApplication",
+      "accent": "#D08A1E",
+      "long": "Kinlantern asks short questions and turns your answers into a family binder. People to call, bills that must go on, home, pets, children, wishes and where papers are each have a section. From your answers it makes two lists: the first 24 hours and the first month. Print it on A4 or US Letter, or put it in a locked file for a person you trust. Everything is stored encrypted on your phone, behind a PIN, with no account and no cloud. It never asks for passwords. It is not a will and not legal advice.",
+      "who": "Parents, people who live alone and anyone who looks after somebody else's papers.",
+      "pick": "Kinlantern to make a family emergency binder.",
+      "alt": {
+        "icon": "Kinlantern app icon",
+        "tile": "Kinlantern title with a lit lantern",
+        "shots": [
+          "The family binder with its progress and dates",
+          "The list for the first 24 hours",
+          "Print and share options for the binder"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "tagfold",
+      "name": "Tagfold",
+      "descriptor": "livestock record book",
+      "category": "tools",
+      "package": "com.kalmarium.tagfold",
+      "site": "https://tagfold.kalmarium.com/",
+      "hook": "Type the last digits of an ear tag and see the animal, its family and its treatments",
+      "bullets": [
+        "Sheep, goats, cattle, pigs, poultry, rabbits and more",
+        "Shows when milk, meat and eggs are OK again",
+        "Births, weights, eggs, costs and sales in one book"
+      ],
+      "audience": "Small farms and smallholders",
+      "price": "Free for up to 10 animals, a flock counts as one; Pro per year",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "UtilitiesApplication",
+      "accent": "#B98900",
+      "long": "Tagfold is an offline record book for a small farm. Type the last digits of the ear tag and you see the animal, its family and its treatments. Enter the waiting days from the label, and the book shows when milk, meat and eggs are OK again. Treat, weigh, move or sell a whole group in one go. Lambing, kidding, calving and hatching fill in the parents for you. Eggs, milk and money add up to a year in numbers. No account and no server. It is a private book, not an official animal register.",
+      "who": "People with a few sheep, goats, cows or hens who now use paper or a spreadsheet.",
+      "pick": "Tagfold to keep records of farm animals.",
+      "alt": {
+        "icon": "Tagfold app icon",
+        "tile": "Tagfold title with yellow ear tags",
+        "shots": [
+          "Finding an animal by its ear tag number",
+          "A goat's page that shows when milk is OK again",
+          "The year in numbers with milk, eggs and costs"
+        ]
+      },
+      "aiArt": false,
       "video": null,
       "youtube": ""
     }
@@ -867,7 +1219,7 @@
     "title": "Kalmarium Services: FAQ About Our Apps, Privacy and Ads",
     "description": "Answers about Kalmarium Services and its apps: who we are, what the apps cost, ads, accounts, privacy, AI artwork, iPhone versions and how to contact us.",
     "h1": "Kalmarium Services: frequently asked questions",
-    "lede": "Kalmarium Services is an independent studio in Almere, the Netherlands, that makes Android apps and games. These are the questions we hear most, with plain answers.",
+    "lede": "Kalmarium Services is an independent studio in Almere, the Netherlands, that makes apps and games for Android, iPhone and iPad. These are the questions we hear most, with plain answers.",
     "groups": [
       {
         "h": "About Kalmarium Services",
@@ -878,11 +1230,11 @@
           },
           {
             "q": "What are the Kalmarium apps?",
-            "a": "Thirteen apps: six games (Knowdrop, Mahjong365, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Multilingual Reader, Bilingua Tutor and Prep 4 Cert) and three tools (Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold). Stitch Parade is coming soon to Google Play."
+            "a": "Seven games (Knowdrop, Mahjong365, Pipwhistle, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Multilingual Reader, Bilingua Tutor and Prep 4 Cert) and eleven tools (Arbor, Color Noiser, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold). Stitch Parade is coming soon to Google Play."
           },
           {
             "q": "Where can I find the apps?",
-            "a": "On our Google Play developer page and on this website. Knowdrop, Mahjong365, Lingua Pairs and Bilingua Tutor are also on the App Store for iPhone and iPad."
+            "a": "On our Google Play developer page and on this website. Knowdrop, Mahjong365, Gleamhold, CyberManiac, Lingua Pairs, Multilingual Reader, Bilingua Tutor, Lazy Intercom, Arbor, Color Noiser, Sawtally and Snag Heron are also on the App Store for iPhone and iPad."
           },
           {
             "q": "How do I contact Kalmarium Services?",
@@ -895,15 +1247,15 @@
         "faq": [
           {
             "q": "Are the apps free?",
-            "a": "Most are free to start, with a small banner that a one-time purchase removes. Multilingual Reader and Bilingua Tutor have no ads and a free trial or free core. Crack A Fold is a paid app with no ads. Each Google Play listing shows the price in your country."
+            "a": "Many are free to start, with a small banner that a one-time purchase removes. Others have no ads, a free part and an upgrade. Arbor is free. Crack A Fold and Saylergy are paid apps with no ads. The store page shows the price in your country."
           },
           {
             "q": "Do the apps have ads?",
-            "a": "Some do. Where an app shows ads, they are small banners that stay out of the way, and the few apps that offer a video ad only show it when you choose to watch. Multilingual Reader, Bilingua Tutor and Crack A Fold have no ads."
+            "a": "Some do. Where an app shows ads, they are small banners that stay out of the way, Pipwhistle can show an ad between rounds, and the few apps that offer a video ad only show it when you choose to watch. Multilingual Reader, Bilingua Tutor, Arbor, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold and Crack A Fold have no ads."
           },
           {
             "q": "Do I have to subscribe?",
-            "a": "No. Twelve of the thirteen apps have no subscription. Knowdrop offers an optional Plus subscription that is never needed to play."
+            "a": "No. Most apps have no subscription. Knowdrop, Pipwhistle, Sawtally, Snag Heron, Litter Ribbon, Kinlantern and Tagfold offer an optional one, and each keeps a free part. Pipwhistle, Sawtally and Kinlantern can also be bought once."
           },
           {
             "q": "Do the apps contain in-app purchases?",
@@ -937,11 +1289,11 @@
         "faq": [
           {
             "q": "Are the apps available on iPhone?",
-            "a": "Four of them are: Knowdrop, Mahjong365, Lingua Pairs and Bilingua Tutor. The others are on Google Play."
+            "a": "Many are: Knowdrop, Mahjong365, Gleamhold, CyberManiac, Lingua Pairs, Multilingual Reader, Bilingua Tutor, Lazy Intercom, Arbor, Color Noiser, Sawtally and Snag Heron. The others are on Google Play."
           },
           {
             "q": "Can I play without internet?",
-            "a": "Knowdrop, Mahjong365 and Tankageddon can be played offline. See the page on offline Android games for details."
+            "a": "Knowdrop, Mahjong365, Pipwhistle and Tankageddon can be played offline. See the page on offline Android games for details."
           }
         ]
       }

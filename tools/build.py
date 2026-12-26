@@ -28,13 +28,13 @@ OG_W, OG_H = 1200, 630
 # Title (25-65 chars) and description (70-170 chars) per page, from docs/PLAN.md section D.
 SEO = {
     "home": ("Kalmarium Apps: Android Apps and Games by Kalmarium Services",
-             "Thirteen Android apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice and network tools."),
+             "Apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice and network tools."),
     "about": ("About Kalmarium Services: Android Apps from the Netherlands",
               "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands, making Android apps and games for Google Play. Company facts and contact."),
     "press": ("Kalmarium Apps Press Kit: Icons, Screenshots and Facts",
-              "Press kit for the thirteen apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
+              "Press kit for the apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
     "games": ("Android Games by Kalmarium: Trivia, Mahjong, Tank Shooter",
-              "Six Android games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Tankageddon, Gleamhold tower defense, CyberManiac maze chase and Stitch Parade."),
+              "Games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Pipwhistle dominoes, Tankageddon, Gleamhold tower defense, CyberManiac and Stitch Parade."),
     "learning": ("Learning Apps for Android: Languages, Grammar, Microsoft Exams",
                  "Learn words with Lingua Pairs, read books with Bilingua, study grammar with Bilingua Tutor and practise for 47 Microsoft exams with Prep 4 Cert."),
     "tools": ("Android Tools and Fun: WiFi Analyzer, Intercom, Fold Prank",
@@ -427,7 +427,8 @@ def first_sentence(text):
 
 
 NUM = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten",
-       11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen", 15: "fifteen"}
+       11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen", 15: "fifteen",
+       16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen", 20: "twenty", 21: "twenty-one", 22: "twenty-two", 23: "twenty-three", 24: "twenty-four"}
 NOUN = {"games": "games", "learning": "learning apps", "tools": "tools"}
 
 
@@ -440,7 +441,7 @@ def lede(s):
     listing = ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
     soon = len([a for a in s.apps if a.get("comingSoon")])
     tail = "all on Google Play" if not soon else "%s on Google Play and %s coming soon" % (NUM.get(s.total - soon, s.total - soon), NUM.get(soon, soon))
-    return "%s small Android apps from one independent studio in the Netherlands: %s, %s." % (
+    return "%s small apps from one independent studio in the Netherlands: %s, %s." % (
         str(NUM.get(s.total, s.total)).capitalize(), listing, tail)
 
 
@@ -448,7 +449,7 @@ def about_html(s, home=True):
     site = s.site
     text = site.get("about")
     if not text:
-        text = ("%s is a one-person studio in %s, the Netherlands. It makes small Android apps and games and publishes them on Google Play. "
+        text = ("%s is a one-person studio in %s, the Netherlands. It makes small apps and games and publishes them on Google Play and the App Store. "
                 "Each app has its own website and privacy policy; this site is the catalogue that ties them together. "
                 "Questions, bug reports and ideas are welcome by email." % (site["legalName"], site["city"]))
     out = []
@@ -468,7 +469,7 @@ def page_home(s):
     strip = "".join(
         '<li><a href="#%s"><b aria-hidden="true">%02d</b>%s<span aria-hidden="true">%s</span></a></li>'
         % (E(a["id"]), s.index[a["id"]],
-           img_tag(s, "img/%s/icon.webp" % a["id"], a.get("alt", {}).get("icon") or a["name"] + " app icon", (192, 192), lazy=False,
+           img_tag(s, "img/%s/icon.webp" % a["id"], a.get("alt", {}).get("icon") or a["name"] + " app icon", (192, 192), lazy=s.index[a["id"]] > 10,
                    force=(80, 80)),
            E(a["name"]))
         for a in s.apps)
@@ -661,7 +662,7 @@ def page_press(s):
         % (kb(fsz(s, "brand/dev-icon-512.png")), kb(fsz(s, "brand/play-header-4096x2304.jpg")), kb(fsz(s, "assets/logo.svg"))))
     main = (
         '<div class="wrap phead">\n%s\n<h1>Press kit</h1>\n'
-        '<p class="lede">Icons, screenshots and plain facts for the thirteen apps by Kalmarium Services, on Google Play (Stitch Parade is coming soon) and some also on the App Store. Free to use in articles and reviews about the apps. '
+        '<p class="lede">Icons, screenshots and plain facts for the apps by Kalmarium Services, on Google Play (Stitch Parade is coming soon) and some also on the App Store. Free to use in articles and reviews about the apps. '
         'Please do not alter the icons. There are no ratings or download numbers here because we do not publish any.</p>\n</div>\n'
         '<div class="wrap">\n<section class="deep" aria-labelledby="dev-h">\n<h2 id="dev-h">Kalmarium Services</h2>\n'
         '<p class="hook">Independent studio in %s, the Netherlands. Apps and games for Android, published on Google Play.</p>\n%s\n'
