@@ -12,7 +12,7 @@
     "homeTitle": "Kalmarium Apps: Android and iPhone Apps and Games",
     "homeDescription": "Small apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice, home, travel and network tools.",
     "h1": "Android apps and games by Kalmarium",
-    "lead": "Small apps and games from Kalmarium Services, an independent studio in the Netherlands: puzzles and arcade games, apps for languages and exams, and tools for home, travel, work and hobbies. All are on Google Play, apart from Stitch Parade, which is coming soon. Many are also on the App Store for iPhone and iPad, and each app below shows the stores it is in. Each page says plainly what it costs and what it does.",
+    "lead": "Small apps and games from Kalmarium Services, an independent studio in the Netherlands: puzzles and arcade games, apps for languages and exams, and tools for home, travel, work and hobbies. All are on Google Play. Many are also on the App Store for iPhone and iPad, and each app below shows the stores it is in. Each page says plainly what it costs and what it does.",
     "howWeBuild": [
       {
         "title": "No account to start",
@@ -42,7 +42,7 @@
       "title": "Games for Android and iPhone: Trivia, Mahjong, Dominoes",
       "description": "Games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Pipwhistle dominoes, Tankageddon, Gleamhold tower defense, CyberManiac and Stitch Parade.",
       "h1": "Games: trivia, mahjong, dominoes, tank shooter, tower defense, maze chase and cross-stitch",
-      "intro": "Seven games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, Mexican Train dominoes with a deal you can check, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase and a cozy cross-stitch puzzle. Knowdrop, Mahjong365, Pipwhistle and Tankageddon can be played without an internet connection and without an account. Stitch Parade is coming soon to Google Play. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
+      "intro": "Seven games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, Mexican Train dominoes with a deal you can check, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase and a cozy cross-stitch puzzle. Knowdrop, Mahjong365, Pipwhistle and Tankageddon can be played without an internet connection and without an account. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
       "faq": [
         {
           "q": "Which of these games work offline?",
@@ -57,8 +57,8 @@
           "a": "No. Mahjong365, Pipwhistle, Tankageddon, Gleamhold, CyberManiac and Stitch Parade need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
         },
         {
-          "q": "Is Stitch Parade out yet?",
-          "a": "Not yet. Its website is live and its Google Play listing is coming soon. This page will show the Google Play button when it is released."
+          "q": "What is Stitch Parade?",
+          "a": "A calm cross-stitch puzzle, new on Google Play in December 2026. Tap thread spools onto a conveyor belt, and each spool sews the stitches of its own colour until the picture is done."
         },
         {
           "q": "Which one should I start with?",
@@ -353,8 +353,7 @@
       "category": "games",
       "package": "com.kalmarium.stitchparade",
       "site": "https://stitchparade.kalmarium.com/",
-      "comingSoon": true,
-      "hook": "Tap thread spools onto a conveyor belt and stitch cozy cross-stitch pictures; coming soon",
+      "hook": "Tap thread spools onto a conveyor belt and stitch cozy cross-stitch pictures",
       "bullets": [
         "Daily stitch, a gallery, hint and shuffle boosters",
         "Photo puzzles made on your phone; the photo is never uploaded",
@@ -367,9 +366,9 @@
       "schemaType": "VideoGame",
       "applicationCategory": "GameApplication",
       "accent": "#d9694a",
-      "long": "Stitch Parade is a cozy puzzle about thread and tiny crosses. A conveyor belt runs around a blank piece of cloth. Tap a spool and it rides the belt, sewing one cross every time it passes a stitch of its own colour. Choose which spool goes next and keep the waiting row from overflowing, because a full row loses the level. Pictures grow from small 8 by 8 designs to big 20 by 20 art, and every finished piece is kept in your gallery. A daily stitch gives everyone the same puzzle, and photo puzzles turn one of your own pictures into a level on your device. It is coming soon to Google Play. The pictures are AI-made and turned into patterns by us.",
+      "long": "Stitch Parade is a cozy puzzle about thread and tiny crosses. A conveyor belt runs around a blank piece of cloth. Tap a spool and it rides the belt, sewing one cross every time it passes a stitch of its own colour. Choose which spool goes next and keep the waiting row from overflowing, because a full row loses the level. Pictures grow from small 8 by 8 designs to big 20 by 20 art, and every finished piece is kept in your gallery. A daily stitch gives everyone the same puzzle, and photo puzzles turn one of your own pictures into a level on your device. The pictures are AI-made and turned into patterns by us.",
       "who": "Players who like a calm puzzle with a little planning and a pretty result.",
-      "pick": "Stitch Parade for a calm puzzle, once it is out.",
+      "pick": "Stitch Parade for a calm cross-stitch puzzle.",
       "alt": {
         "icon": "Stitch Parade app icon",
         "tile": "Stitch Parade title with colourful thread spools and cross-stitch pictures of a fox and a flower",
@@ -1230,7 +1229,7 @@
           },
           {
             "q": "What are the Kalmarium apps?",
-            "a": "Seven games (Knowdrop, Mahjong365, Pipwhistle, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Multilingual Reader, Bilingua Tutor and Prep 4 Cert) and eleven tools (Arbor, Color Noiser, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold). Stitch Parade is coming soon to Google Play."
+            "a": "Seven games (Knowdrop, Mahjong365, Pipwhistle, Tankageddon, Gleamhold, CyberManiac and Stitch Parade), four learning apps (Lingua Pairs, Multilingual Reader, Bilingua Tutor and Prep 4 Cert) and eleven tools (Arbor, Color Noiser, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Ultimate Network Troubleshooter, Lazy Intercom and Crack A Fold)."
           },
           {
             "q": "Where can I find the apps?",
