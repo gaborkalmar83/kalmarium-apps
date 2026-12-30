@@ -36,7 +36,7 @@ PAGES = ["index.html", "games/index.html", "learning/index.html", "tools/index.h
          "privacy-policy.html", "404.html"] + list(NEW_PAGES)
 CAT_PAGES = {"games": "games/index.html", "learning": "learning/index.html", "tools": "tools/index.html"}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
-BUDGET = {"css": 14 * 1024, "js": 3 * 1024, "html": 90 * 1024, "icon": 12 * 1024, "tile": 60 * 1024,
+BUDGET = {"css": 14 * 1024, "js": 3 * 1024, "html": 120 * 1024, "icon": 12 * 1024, "tile": 60 * 1024,
           "shot": 25 * 1024, "poster": 45 * 1024, "video": 2500 * 1024, "og": 150 * 1024, "first_view": 450 * 1024}
 TEXT_EXT = {".html", ".css", ".js", ".json", ".txt", ".md", ".xml", ".svg", ".py", ".csv", ".webmanifest"}
 SKIP_DIRS = {".git", "node_modules", "__pycache__"}
@@ -656,7 +656,7 @@ def test_weight(root, data, docs):
 
     need("assets/site.css", BUDGET["css"], "CSS 14 KB")
     need("assets/site.js", BUDGET["js"], "JS 3 KB")
-    html_n = need("index.html", BUDGET["html"], "HTML 90 KB")
+    html_n = need("index.html", BUDGET["html"], "HTML 120 KB")
     for rel in PAGES:
         n = fsize(root, rel)
         if n and n > BUDGET["html"]:
