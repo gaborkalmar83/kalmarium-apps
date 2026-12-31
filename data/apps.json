@@ -102,9 +102,9 @@
       "name": "Tools and fun",
       "path": "/tools/",
       "title": "Tools for Android and iPhone: Home, Travel, WiFi, Hobbies",
-      "description": "Apps for plywood cuts, home snags, hot tubs, allergy cards, a talking board, private AI chat, noise for sleep, WiFi checks, pets, choir and work crews.",
+      "description": "Apps for plywood cuts, home snags, hot tubs, allergy cards, a talking board, private AI chat, noise for sleep, WiFi checks, pets, choir, crews and knee or hip recovery.",
       "h1": "Tools and fun: home, travel, hobbies, WiFi and a fold prank",
-      "intro": "Practical apps that each do one job, and one joke. Plan plywood cuts with Sawtally, list the defects of a new home with Snag Heron, explain a food allergy abroad with Saylergy, make a family binder with Kinlantern, keep hot tub water in range with Tub Otter, and sort your tasks on a mind map with Arbor. Talkquilt speaks for people who tap pictures, Choir Stall helps you learn your part, CrewSlip holds and signs off safety talks, and Cumulocalus chats with your own AI models. Color Noiser plays steady noise for sleep, Litter Ribbon and Tagfold keep records of puppies and farm animals, Ultimate Network Troubleshooter finds out what is wrong with your WiFi, Lazy Intercom turns your family's phones into a voice intercom, and Crack A Fold makes a foldable phone look broken for a moment. None of them needs an account.",
+      "intro": "Practical apps that each do one job, and one joke. Plan plywood cuts with Sawtally, list the defects of a new home with Snag Heron, explain a food allergy abroad with Saylergy, make a family binder with Kinlantern, keep hot tub water in range with Tub Otter, and sort your tasks on a mind map with Arbor. Talkquilt speaks for people who tap pictures, Choir Stall helps you learn your part, CrewSlip holds and signs off safety talks, Cumulocalus chats with your own AI models, and First Stairs is a diary for the weeks after a knee or hip replacement. Color Noiser plays steady noise for sleep, Litter Ribbon and Tagfold keep records of puppies and farm animals, Ultimate Network Troubleshooter finds out what is wrong with your WiFi, Lazy Intercom turns your family's phones into a voice intercom, and Crack A Fold makes a foldable phone look broken for a moment. None of them needs an account.",
       "faq": [
         {
           "q": "Is it legal to scan a network with Ultimate Network Troubleshooter?",
@@ -124,11 +124,11 @@
         },
         {
           "q": "Which of these tools have no ads?",
-          "a": "Arbor, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Talkquilt, Tub Otter, Choir Stall, CrewSlip and Crack A Fold have no ads. Cumulocalus, Color Noiser, Ultimate Network Troubleshooter and Lazy Intercom show one small banner that a one-time purchase removes."
+          "a": "Arbor, Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Talkquilt, Tub Otter, Choir Stall, CrewSlip, First Stairs and Crack A Fold have no ads. Cumulocalus, Color Noiser, Ultimate Network Troubleshooter and Lazy Intercom show one small banner that a one-time purchase removes."
         },
         {
           "q": "Where are my records kept?",
-          "a": "On your phone. Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Tub Otter and CrewSlip have no account and no server of ours, and what you type stays on the device until you share or export it."
+          "a": "On your phone. Sawtally, Snag Heron, Litter Ribbon, Saylergy, Kinlantern, Tagfold, Tub Otter, CrewSlip and First Stairs have no account and no server of ours, and what you type stays on the device until you share or export it."
         }
       ]
     }
@@ -1339,6 +1339,42 @@
         ]
       },
       "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "first-stairs",
+      "name": "First Stairs",
+      "descriptor": "knee and hip recovery diary",
+      "category": "tools",
+      "package": "com.kalmarium.firststairs",
+      "site": "https://firststairs.kalmarium.com/",
+      "hook": "Twelve weeks after a knee or hip replacement, drawn as one walking map",
+      "bullets": [
+        "A check-in of about a minute: pain, sleep, walk, photo, note",
+        "Every first gets a wooden signpost with its date",
+        "No account, no ads, the diary stays on your phone"
+      ],
+      "audience": "People getting a new knee or hip",
+      "price": "Free before the operation and for the first 3 days on the map; one payment opens the full map",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "MedicalApplication",
+      "accent": "#C9372C",
+      "long": "First Stairs is a diary for the twelve weeks after a knee or hip replacement, drawn as a walking map. Each day you write down, a red line goes a little further. Before the operation there is a list for home, the hospital bag and your questions for the surgeon. Afterwards you note pain, sleep and how far you walked, and copy in the plan your own physio gave you. You can send a picture of the map to family or make a PDF for your physio. It is not a medical device, it does not choose exercises and it gives no medical advice.",
+      "who": "People who want to look back at how far they came, and the family who follows along.",
+      "pick": "First Stairs to keep a diary after a knee or hip replacement.",
+      "alt": {
+        "icon": "First Stairs app icon",
+        "tile": "A walking map with a red route, a signpost and a small hut",
+        "shots": [
+          "The walking map on day 31 in First Stairs",
+          "The list for home and the hospital bag",
+          "The daily check-in with pain, sleep and walk"
+        ]
+      },
+      "aiArt": false,
       "video": null,
       "youtube": ""
     }
