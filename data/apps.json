@@ -301,9 +301,9 @@
         "icon": "Gleamhold app icon",
         "tile": "Gleamhold title beside a floating low-poly island with a glowing citadel, turrets and marching enemies",
         "shots": [
-          "A Gleamhold battle on a floating island with the wave counter and coin total on top",
-          "The build menu in Gleamhold offering a Bolt Tower for 40 gold",
-          "The Gleamhold upgrades screen listing turret damage, fire rate, range and critical hits"
+          "Turrets guard the road to the citadel on a green floating island",
+          "A burning island with turrets along the road",
+          "A snowy island with an icy road"
         ]
       },
       "aiArt": true
