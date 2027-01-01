@@ -521,7 +521,7 @@ def page_home(s):
         % (n, h1_html, E(site.get("lead") or lede(s)),
            strip, "\n".join(cats_html), how, about))
     graph = [ld_org(s), ld_website(s), ld_list(s, s.apps, "home", s.url + "/")]
-    graph += [compact(ld_video(s, a)) for a in s.apps if a.get("video")]
+    # VideoObject nodes live on the category pages only: 30+ of them push the home page over its size budget.
     return page_shell(s, "home", title, desc, "/", main, graph)
 
 

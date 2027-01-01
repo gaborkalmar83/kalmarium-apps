@@ -513,7 +513,7 @@ def test_jsonld(root, data, docs):
             if "BreadcrumbList" not in types:
                 bad.append("%s: BreadcrumbList missing" % rel)
         vids = types.get("VideoObject", [])
-        shown = [a for a in data["apps"] if a.get("video") and (rel == "index.html" or CAT_PAGES.get(a["category"]) == rel)]
+        shown = [a for a in data["apps"] if a.get("video") and CAT_PAGES.get(a["category"]) == rel]
         if len(vids) != len(shown):
             bad.append("%s: %d VideoObject nodes for %d self-hosted videos" % (rel, len(vids), len(shown)))
         for v in vids:
