@@ -221,7 +221,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/mahjong365.mp4",
+        "poster": "img/mahjong365/tile.webp",
+        "duration": 32,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1040823,
+        "title": "Mahjong365: A mahjong level for every day",
+        "description": "Mahjong365 is classic mahjong solitaire played the quiet way."
+      },
       "youtube": ""
     },
     {
@@ -306,7 +316,18 @@
           "A snowy island with an icy road"
         ]
       },
-      "aiArt": true
+      "aiArt": true,
+      "video": {
+        "file": "video/gleamhold.mp4",
+        "poster": "video/gleamhold-poster.webp",
+        "duration": 31,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1059374,
+        "title": "Gleamhold: Hold the light as the dark rises",
+        "description": "Gleamhold is a 3D idle tower defense on floating low-poly islands."
+      }
     },
     {
       "id": "cybermaniac",
@@ -344,7 +365,18 @@
           "Spinning blades around the droid in a CyberManiac corridor with the line Blades out. Cut through."
         ]
       },
-      "aiArt": true
+      "aiArt": true,
+      "video": {
+        "file": "video/cybermaniac.mp4",
+        "poster": "video/cybermaniac-poster.webp",
+        "duration": 28,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 2078532,
+        "title": "CyberManiac: 3D maze chase on 99 floors (trailer)",
+        "description": "CyberManiac is a 3D top-down maze chase set in a dark office tower with 99 floors."
+      }
     },
     {
       "id": "stitch-parade",
@@ -378,7 +410,18 @@
           "A Stitch Parade picture half stitched with a waiting row of spools"
         ]
       },
-      "aiArt": true
+      "aiArt": true,
+      "video": {
+        "file": "video/stitch-parade.mp4",
+        "poster": "video/stitch-parade-poster.webp",
+        "duration": 26,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 745928,
+        "title": "Stitch Parade: Cozy cross-stitch puzzles",
+        "description": "Stitch Parade is a cozy puzzle about thread and tiny crosses."
+      }
     },
     {
       "id": "pipwhistle",
@@ -417,7 +460,17 @@
         ]
       },
       "aiArt": false,
-      "video": null,
+      "video": {
+        "file": "video/pipwhistle.mp4",
+        "poster": "img/pipwhistle/tile.webp",
+        "duration": 26,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 794137,
+        "title": "Pipwhistle: Mexican Train dominoes",
+        "description": "Pipwhistle is Mexican Train dominoes for one phone. Play against computer players that see only their own tiles, or pass the phone round the table."
+      },
       "youtube": ""
     },
     {
@@ -457,8 +510,18 @@
         ]
       },
       "aiArt": false,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/sunday-canasta.mp4",
+        "poster": "img/sunday-canasta/tile.webp",
+        "duration": 28,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 853841,
+        "title": "Sunday Canasta: Hand and foot with your house rules",
+        "description": "Sunday Canasta is the hand and foot card game for one person."
+      },
+      "youtube": "yOCb3bEWjlw"
     },
     {
       "id": "pylonfall",
@@ -493,7 +556,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/pylonfall.mp4",
+        "poster": "img/pylonfall/tile.webp",
+        "duration": 24,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 837830,
+        "title": "Pylonfall: Hold the rift",
+        "description": "Pylonfall is a 3D sci-fi tower defense. You build pylons on a dark, glowing battlefield and hold the core against walkers, gunships, warships and machines that dig."
+      },
       "youtube": ""
     },
     {
@@ -529,8 +602,18 @@
         ]
       },
       "aiArt": true,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/grudge-row.mp4",
+        "poster": "video/grudge-row-poster.webp",
+        "duration": 29,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 932950,
+        "title": "Grudge Row: Spite and Malice against six painted rogues",
+        "description": "Grudge Row is the card game Spite and Malice, the way it is played at the kitchen table."
+      },
+      "youtube": "d8hk0pv_Bpw"
     },
     {
       "id": "batter-canal",
@@ -570,7 +653,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/batter-canal.mp4",
+        "poster": "video/batter-canal-poster.webp",
+        "duration": 25,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 980723,
+        "title": "Batter Canal: Dutch pancakes in one black iron pan",
+        "description": "Batter Canal is a calm cooking game in a warm kitchen on a canal in Utrecht."
+      },
       "youtube": ""
     },
     {
@@ -710,7 +803,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/bilingua-tutor.mp4",
+        "poster": "img/bilingua-tutor/tile.webp",
+        "duration": 24,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 752461,
+        "title": "Bilingua Tutor: Understand the grammar, not only the words",
+        "description": "Most apps tell you a sentence is wrong. Bilingua Tutor shows you which rule you broke and why that rule exists, lets you drill it, and brings it back a few days later, just before you would forget it."
+      },
       "youtube": ""
     },
     {
@@ -786,7 +889,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/tailcomb.mp4",
+        "poster": "img/tailcomb/tile.webp",
+        "duration": 19,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 483315,
+        "title": "Tailcomb: Practice for your cosmetology exam, step by step",
+        "description": "Tailcomb helps you get ready for the cosmetology state board exam in the United States."
+      },
       "youtube": ""
     },
     {
@@ -826,7 +939,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/zegwoord.mp4",
+        "poster": "img/zegwoord/tile.webp",
+        "duration": 20,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 614978,
+        "title": "Zegwoord: Woorden terugvinden, rustig thuis",
+        "description": "Zegwoord is an app in Dutch for practising words together or alone."
+      },
       "youtube": ""
     },
     {
@@ -862,8 +985,18 @@
         ]
       },
       "aiArt": true,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/low-room.mp4",
+        "poster": "img/low-room/tile.webp",
+        "duration": 22,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 648119,
+        "title": "Low Room: Play bass with a band",
+        "description": "Low Room listens while you play bass and tells you, note by note and in milliseconds, if you were early or late."
+      },
+      "youtube": "ZDttkrTtrss"
     },
     {
       "id": "network-troubleshooter",
@@ -984,7 +1117,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/crack-a-fold.mp4",
+        "poster": "img/crack-a-fold/tile.webp",
+        "duration": 21,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 660310,
+        "title": "Crack A Fold: The harmless crack prank for foldables",
+        "description": "Crack A Fold is a prank for foldable Android phones. Arm it, hand your phone to a friend, and the moment they fold it they hear a sharp crack, feel a short jolt and see a broken crease across the big screen."
+      },
       "youtube": ""
     },
     {
@@ -1024,7 +1167,17 @@
         ]
       },
       "aiArt": false,
-      "video": null,
+      "video": {
+        "file": "video/arbor.mp4",
+        "poster": "img/arbor/tile.webp",
+        "duration": 23,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 599193,
+        "title": "Arbor: Tasks, notes and projects on a mind map",
+        "description": "Arbor is a task manager that looks like a tree. Tasks, notes and subprojects sit on a canvas, and you drag them where they belong."
+      },
       "youtube": ""
     },
     {
@@ -1064,7 +1217,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/color-noiser.mp4",
+        "poster": "img/color-noiser/tile.webp",
+        "duration": 22,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 589764,
+        "title": "Color Noiser: Noise made live on your phone",
+        "description": "Color Noiser makes six colours of noise on your phone: white, pink, brown, green, blue and grey."
+      },
       "youtube": ""
     },
     {
@@ -1104,8 +1267,18 @@
         ]
       },
       "aiArt": true,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/sawtally.mp4",
+        "poster": "img/sawtally/tile.webp",
+        "duration": 35,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1145714,
+        "title": "Sawtally: Plywood cut plans, every cut in order",
+        "description": "Sawtally plans how to cut plywood and boards. Type the parts, choose the wood, and it looks for a layout with little waste."
+      },
+      "youtube": "kwfKG2XOOyE"
     },
     {
       "id": "snag-heron",
@@ -1144,8 +1317,18 @@
         ]
       },
       "aiArt": true,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/snag-heron.mp4",
+        "poster": "img/snag-heron/tile.webp",
+        "duration": 32,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 972466,
+        "title": "Snag Heron: Every snag in your new home, numbered",
+        "description": "Snag Heron helps you inspect a new home room by room. About 250 checks tell you what to look at and how to test it, and some change with your country: the United Kingdom, Ireland, the Netherlands or the United States."
+      },
+      "youtube": "6xZcyhO7C2U"
     },
     {
       "id": "litter-ribbon",
@@ -1184,8 +1367,18 @@
         ]
       },
       "aiArt": false,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/litter-ribbon.mp4",
+        "poster": "img/litter-ribbon/tile.webp",
+        "duration": 32,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 871470,
+        "title": "Litter Ribbon: The record book for dog breeders",
+        "description": "Litter Ribbon is a record book for people who breed dogs at home."
+      },
+      "youtube": "BrBeDxminbc"
     },
     {
       "id": "saylergy",
@@ -1220,7 +1413,17 @@
         ]
       },
       "aiArt": false,
-      "video": null,
+      "video": {
+        "file": "video/saylergy.mp4",
+        "poster": "img/saylergy/tile.webp",
+        "duration": 20,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 592943,
+        "title": "Saylergy: Show the kitchen what you cannot eat",
+        "description": "Saylergy makes a clear card for food allergy, coeliac disease or food intolerance in the language of the country you are in."
+      },
       "youtube": ""
     },
     {
@@ -1256,7 +1459,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/kinlantern.mp4",
+        "poster": "img/kinlantern/tile.webp",
+        "duration": 33,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1001082,
+        "title": "Kinlantern: Your family binder, page by page",
+        "description": "Kinlantern asks short questions and turns your answers into a family binder."
+      },
       "youtube": ""
     },
     {
@@ -1296,8 +1509,18 @@
         ]
       },
       "aiArt": false,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/tagfold.mp4",
+        "poster": "img/tagfold/tile.webp",
+        "duration": 32,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1019078,
+        "title": "Tagfold: Your herd and flock in one offline book",
+        "description": "Tagfold is an offline record book for a small farm. Type the last digits of the ear tag and you see the animal, its family and its treatments."
+      },
+      "youtube": "o_xA94_0v9M"
     },
     {
       "id": "cumulocalus",
@@ -1332,7 +1555,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/cumulocalus.mp4",
+        "poster": "img/cumulocalus/tile.webp",
+        "duration": 30,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 893753,
+        "title": "Cumulocalus: Private chat with your own AI models",
+        "description": "Cumulocalus is an AI chat app where you choose where the answers come from: a model on your home network, your own Anthropic or Azure OpenAI key, or a small model that runs on the phone."
+      },
       "youtube": ""
     },
     {
@@ -1372,7 +1605,17 @@
         ]
       },
       "aiArt": false,
-      "video": null,
+      "video": {
+        "file": "video/talkquilt.mp4",
+        "poster": "img/talkquilt/tile.webp",
+        "duration": 21,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 652423,
+        "title": "Talkquilt: Tap pictures, and the device says it",
+        "description": "Talkquilt is a talking board for children and adults who talk with pictures."
+      },
       "youtube": ""
     },
     {
@@ -1408,8 +1651,18 @@
         ]
       },
       "aiArt": true,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/tub-otter.mp4",
+        "poster": "img/tub-otter/tile.webp",
+        "duration": 29,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 885527,
+        "title": "Tub Otter: One next step for your hot tub",
+        "description": "Tub Otter helps you keep hot tub water clear, one step at a time."
+      },
+      "youtube": "yRUJN4V8yYc"
     },
     {
       "id": "choir-stall",
@@ -1448,8 +1701,18 @@
         ]
       },
       "aiArt": false,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/choir-stall.mp4",
+        "poster": "img/choir-stall/tile.webp",
+        "duration": 31,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 957600,
+        "title": "Choir Stall: Learn your own line at home",
+        "description": "Choir Stall pulls your part out of the page. Your line stands large and red on one long folded sheet, the other voices stay pale around it, and the choir sings along."
+      },
+      "youtube": "Y7nrzMh40SQ"
     },
     {
       "id": "crewslip",
@@ -1488,8 +1751,18 @@
         ]
       },
       "aiArt": true,
-      "video": null,
-      "youtube": ""
+      "video": {
+        "file": "video/crewslip.mp4",
+        "poster": "video/crewslip-poster.webp",
+        "duration": 26,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 883565,
+        "title": "CrewSlip: Short safety talks, signed on your phone",
+        "description": "CrewSlip is a pad of safety talks for crews that speak more than one language."
+      },
+      "youtube": "pguh1wp0Vr4"
     },
     {
       "id": "first-stairs",
@@ -1524,7 +1797,17 @@
         ]
       },
       "aiArt": false,
-      "video": null,
+      "video": {
+        "file": "video/first-stairs.mp4",
+        "poster": "video/first-stairs-poster.webp",
+        "duration": 25,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 822984,
+        "title": "First Stairs: A diary for your new knee or hip",
+        "description": "First Stairs is a diary for the twelve weeks after a knee or hip replacement, drawn as a walking map."
+      },
       "youtube": ""
     }
   ],

@@ -1,7 +1,7 @@
 {
  "https://apps.kalmarium.com/": {
   "date": "2027-01-01",
-  "hash": "cd2fc50bb6543f19"
+  "hash": "b300f31b47414ba3"
  },
  "https://apps.kalmarium.com/about/": {
   "date": "2027-01-01",
@@ -21,11 +21,11 @@
  },
  "https://apps.kalmarium.com/games/": {
   "date": "2027-01-01",
-  "hash": "b169bf2a7ebb9109"
+  "hash": "d4061b70e19d27f4"
  },
  "https://apps.kalmarium.com/learning/": {
   "date": "2027-01-01",
-  "hash": "927b426dcca99812"
+  "hash": "d93cb193fc644304"
  },
  "https://apps.kalmarium.com/offline-android-games/": {
   "date": "2027-01-01",
@@ -41,6 +41,6 @@
  },
  "https://apps.kalmarium.com/tools/": {
   "date": "2027-01-01",
-  "hash": "fac9bef8bccf85b7"
+  "hash": "a721be245be74c93"
  }
 }
