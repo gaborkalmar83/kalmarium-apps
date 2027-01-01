@@ -667,6 +667,51 @@
       "youtube": ""
     },
     {
+      "id": "scorch-table",
+      "name": "Scorch Table",
+      "descriptor": "friendly roast party card game",
+      "category": "games",
+      "package": "com.kalmarium.scorchtable",
+      "site": "https://scorchtable.kalmarium.com/",
+      "hook": "Finish the joke with your best burn and win over the crowd",
+      "bullets": [
+        "Solo against three bot comedians, or 2 to 8 players on one phone",
+        "Four decks, mild or medium heat, and a daily table",
+        "Ads on menus and result screens only; no account"
+      ],
+      "audience": "Friends of 16 and older who like party games",
+      "price": "Free, with ads on menus; one-time purchase removes them",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#D9481C",
+      "long": "Scorch Table is a friendly roast party game about reading the room. You get a target, half a joke and seven burns, and you play the burn that makes the crowd roar. Alone you play against three bot comedians for a hidden crowd with its own taste. With friends you pass one phone round the table, 2 to 8 players, and the judge changes every round. There are four decks, mild or medium heat, and a daily table that deals everyone the same cards. Every person on a card is made up, nobody can type anything, and there are no jokes about protected groups. The humour is meant for players of 16 and older. The pictures are AI-made.",
+      "who": "Groups with one phone on the table, and anyone who wants a round alone.",
+      "pick": "Scorch Table for a kind roast game with friends.",
+      "alt": {
+        "icon": "Scorch Table app icon",
+        "tile": "Scorch Table title with friends laughing around a card table",
+        "shots": [
+          "A Scorch Table round: a target, half a joke and a hand of burns",
+          "The round result with the winning burn",
+          "Guessing what the crowd loves for extra points"
+        ]
+      },
+      "aiArt": true,
+      "video": {
+        "file": "video/scorch-table.mp4",
+        "poster": "img/scorch-table/tile.webp",
+        "duration": 22,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 676529,
+        "title": "Scorch Table: a friendly roast party card game",
+        "description": "Scorch Table is a friendly roast party game about reading the room."
+      }
+    },
+    {
       "id": "lingua-pairs",
       "name": "Lingua Pairs",
       "descriptor": "language memory game",
