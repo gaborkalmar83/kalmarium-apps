@@ -439,7 +439,7 @@ def test_links(root, data, docs):
                 bad.append("%s: %s -> no #%s in target" % (rel, url, frag))
     home_pk = {pkg for r, pkg in seen_play if r == "index.html"}
     for pkg, a in pk.items():
-        if a.get("comingSoon"):
+        if a.get("comingSoon") or a.get("iosOnly"):
             continue  # no Google Play listing yet: the pages show "Coming soon" text
         if pkg not in home_pk:
             bad.append("home page has no Play link for %s" % a["name"])
@@ -957,7 +957,7 @@ def test_live(root, data, docs):
     links = []
     for a in data["apps"]:
         links.append((a["name"] + " site", a["site"], None))
-        if not a.get("comingSoon"):
+        if not a.get("comingSoon") and not a.get("iosOnly"):
             links.append((a["name"] + " Play", "https://play.google.com/store/apps/details?id=%s&hl=en" % a["package"], a["package"]))
         if (a.get("appStore") or {}).get("url"):
             links.append((a["name"] + " App Store", a["appStore"]["url"], None))

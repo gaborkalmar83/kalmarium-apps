@@ -30,7 +30,7 @@ SEO = {
     "home": ("Kalmarium Apps: Android Apps and Games by Kalmarium Services",
              "Apps and games by Kalmarium Services of Almere, the Netherlands: games, language learning, exam practice and network tools."),
     "about": ("About Kalmarium Services: Android Apps from the Netherlands",
-              "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands, making Android apps and games for Google Play. Company facts and contact."),
+              "Kalmarium Services B.V. is a small independent studio in Almere, the Netherlands, making apps and games for Android and iPhone. Company facts and contact."),
     "press": ("Kalmarium Apps Press Kit: Icons, Screenshots and Facts",
               "Press kit for the apps by Kalmarium Services: icons, screenshots, the developer logo and one-line facts per app, free to use in articles."),
     "games": ("Android Games by Kalmarium: Trivia, Mahjong, Tank Shooter",
@@ -126,6 +126,8 @@ class Site:
         return (a.get("appStore") or {}).get("url")
 
     def platforms(self, a):
+        if a.get("iosOnly"):
+            return "iPhone and iPad"
         return "Android, iPhone and iPad" if self.appstore(a) else "Android"
 
     def playpage(self, a):
@@ -158,7 +160,7 @@ def ld_org(s):
         "@type": "Organization", "@id": s.url + "/#org", "name": site["org"], "legalName": site["legalName"],
         "alternateName": ["Kalmarium", "Kalmarium Apps"],
         "url": s.url + "/", "logo": s.abs("brand/dev-icon-512.png"), "email": site["email"],
-        "description": "Independent studio in Almere, the Netherlands, making Android apps and games for Google Play.",
+        "description": "Independent studio in Almere, the Netherlands, making apps and games for Android, iPhone and iPad.",
         "contactPoint": {"@type": "ContactPoint", "email": site["email"], "contactType": "customer support"},
         "address": {"@type": "PostalAddress", "addressLocality": site["city"], "addressCountry": site["country"]},
         "sameAs": same,
@@ -172,16 +174,16 @@ def ld_website(s):
 
 def ld_app(s, a, medium):
     node = {
-        "@type": a["schemaType"], "@id": a["site"] + "#app", "name": a["name"], "description": a["hook"] if medium != "home" else None, "operatingSystem": "Android, iOS" if s.appstore(a) else "Android",
-        "applicationCategory": a["applicationCategory"], "url": a["site"], "installUrl": s.play(a, medium),
+        "@type": a["schemaType"], "@id": a["site"] + "#app", "name": a["name"], "description": a["hook"] if medium != "home" else None, "operatingSystem": "iOS" if a.get("iosOnly") else "Android, iOS" if s.appstore(a) else "Android",
+        "applicationCategory": a["applicationCategory"], "url": a["site"], "installUrl": s.appstore(a) if a.get("iosOnly") else s.play(a, medium),
         "image": s.abs("img/%s/tile.webp" % a["id"]),
         "offers": {"@type": "Offer", "price": str(a["offerPrice"]), "priceCurrency": a.get("offerCurrency", "EUR")},
         "author": {"@id": s.url + "/#org"},
     }
-    if s.appstore(a):
+    if s.appstore(a) and not a.get("iosOnly"):
         node["sameAs"] = [s.appstore(a)]  # the Play page is already the installUrl
     if a["schemaType"] == "VideoGame":
-        node["gamePlatform"] = ["Android", "iOS"] if s.appstore(a) else "Android"
+        node["gamePlatform"] = "iOS" if a.get("iosOnly") else ["Android", "iOS"] if s.appstore(a) else "Android"
     return compact(node)  # the home list leaves out the description: the hook is visible right above it
 
 
@@ -344,6 +346,9 @@ def buttons(s, a, medium):
         return ('<div class="btns"><span class="btn alt" role="note">Coming soon to Google Play</span>'
                 '<a class="btn alt" href="%s" aria-label="More about %s on its own website">More about %s</a></div>'
                 % (E(s.sitelink(a, medium)), E(a["name"]), E(a["name"])))
+    if a.get("iosOnly"):
+        return ('<div class="btns">%s<a class="btn alt" href="%s" aria-label="More about %s on its own website">More about %s</a></div>'
+                % (store_btn(s, a), E(s.sitelink(a, medium)), E(a["name"]), E(a["name"])))
     return (
         '<div class="btns">'
         '<a class="play-badge" href="%s" rel="noopener" aria-label="Get it on Google Play: %s">'
@@ -441,6 +446,9 @@ def lede(s):
     listing = ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
     soon = len([a for a in s.apps if a.get("comingSoon")])
     tail = "all on Google Play" if not soon else "%s on Google Play and %s coming soon" % (NUM.get(s.total - soon, s.total - soon), NUM.get(soon, soon))
+    ios = len([a for a in s.apps if a.get("iosOnly")])
+    if ios and not soon:
+        tail = "%s on Google Play and many also on the App Store" % NUM.get(s.total - ios, s.total - ios)
     return "%s small apps from one independent studio in the Netherlands: %s, %s." % (
         str(NUM.get(s.total, s.total)).capitalize(), listing, tail)
 
@@ -579,7 +587,7 @@ def page_about(s):
         '<tr><th scope="row"><a href="%s">%s</a></th><td data-l="What it does">%s</td><td data-l="Price">%s</td>'
         '<td data-l="Links"><a href="%s">Website</a> &middot; %s</td></tr>'
         % (E(s.sitelink(a, "about")), E(a["name"]), E(a["hook"]), E(a["price"]), E(s.sitelink(a, "about")),
-           "Google Play coming soon" if a.get("comingSoon") else '<a href="%s" rel="noopener">Google Play</a>' % E(s.play(a, "about")))
+           "Google Play coming soon" if a.get("comingSoon") else '<a href="%s" rel="noopener">App Store</a>' % E(s.appstore(a)) if a.get("iosOnly") else '<a href="%s" rel="noopener">Google Play</a>' % E(s.play(a, "about")))
         for a in s.apps)
     facts = site.get("howWeBuild", [])
     how = "".join("<li><b>%s.</b> %s</li>" % (E(f["title"]), E(f["text"])) for f in facts)
@@ -642,7 +650,7 @@ def page_press(s):
         spec += ('<div><dt>Package</dt><dd>%s</dd></div><div><dt>Site</dt><dd><a href="%s">%s</a></dd></div>'
                  '<div><dt>Play</dt><dd>%s</dd></div>'
                  % (E(a["package"]), E(s.sitelink(a, "press")), E(a["site"].replace("https://", "").rstrip("/")),
-                    "Coming soon" if a.get("comingSoon") else '<a href="%s" rel="noopener">%s on Google Play</a>' % (E(s.play(a, "press")), E(a["name"]))))
+                    "Coming soon" if a.get("comingSoon") or a.get("iosOnly") else '<a href="%s" rel="noopener">%s on Google Play</a>' % (E(s.play(a, "press")), E(a["name"]))))
         if s.appstore(a):
             spec += '<div><dt>App Store</dt><dd><a href="%s" rel="noopener">%s on the App Store</a></dd></div>' % (E(s.appstore(a)), E(a["name"]))
         if a.get("aiArt"):
@@ -662,10 +670,10 @@ def page_press(s):
         % (kb(fsz(s, "brand/dev-icon-512.png")), kb(fsz(s, "brand/play-header-4096x2304.jpg")), kb(fsz(s, "assets/logo.svg"))))
     main = (
         '<div class="wrap phead">\n%s\n<h1>Press kit</h1>\n'
-        '<p class="lede">Icons, screenshots and plain facts for the apps by Kalmarium Services, on Google Play (Stitch Parade is coming soon) and some also on the App Store. Free to use in articles and reviews about the apps. '
+        '<p class="lede">Icons, screenshots and plain facts for the apps by Kalmarium Services, on Google Play and the App Store. Free to use in articles and reviews about the apps. '
         'Please do not alter the icons. There are no ratings or download numbers here because we do not publish any.</p>\n</div>\n'
         '<div class="wrap">\n<section class="deep" aria-labelledby="dev-h">\n<h2 id="dev-h">Kalmarium Services</h2>\n'
-        '<p class="hook">Independent studio in %s, the Netherlands. Apps and games for Android, published on Google Play.</p>\n%s\n'
+        '<p class="hook">Independent studio in %s, the Netherlands. Apps and games for Android, iPhone and iPad.</p>\n%s\n'
         '<p>Press contact: <a href="mailto:%s">%s</a>. More about us on the <a href="/about/">About page</a>.</p>\n</section>\n%s\n</div>'
         % (crumbs("Press kit"), E(site["city"]), dev, E(site["email"]), E(site["email"]), "\n".join(blocks)))
     graph = [ld_org(s), ld_website(s),

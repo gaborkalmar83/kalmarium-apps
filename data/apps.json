@@ -40,21 +40,21 @@
       "name": "Games",
       "path": "/games/",
       "title": "Games for Android and iPhone: Trivia, Mahjong, Dominoes",
-      "description": "Games from Kalmarium: Knowdrop trivia, Mahjong365 solitaire, Pipwhistle dominoes, Sunday Canasta, Tankageddon, Gleamhold, CyberManiac and Stitch Parade.",
-      "h1": "Games: trivia, mahjong, dominoes, canasta, tank shooter, tower defense, maze chase and cross-stitch",
-      "intro": "Eight games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, Mexican Train dominoes with a deal you can check, hand and foot canasta with your own house rules, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase and a cozy cross-stitch puzzle. Knowdrop, Mahjong365, Pipwhistle, Sunday Canasta and Tankageddon can be played without an internet connection and without an account. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
+      "description": "Games from Kalmarium: trivia, mahjong, dominoes, canasta, Spite and Malice, tower defense, a tank shooter, a maze chase, cross-stitch and Dutch pancakes.",
+      "h1": "Games: trivia, mahjong, dominoes, card games, tank shooter, tower defense, maze chase, cross-stitch and pancakes",
+      "intro": "Eleven games for different moods: a daily trivia quiz to play alone or with friends, a calm mahjong solitaire with big tiles, Mexican Train dominoes with a deal you can check, hand and foot canasta with your own house rules, an arcade tank shooter with a full campaign, an idle tower defense, a 3D maze chase, a cozy cross-stitch puzzle, a 3D sci-fi tower defense, Spite and Malice against six painted rogues, and a calm kitchen where you bake Dutch pancakes. Knowdrop, Mahjong365, Pipwhistle, Sunday Canasta, Tankageddon, Pylonfall, Grudge Row and Batter Canal can be played without an internet connection and without an account. Looking for a game that teaches something? Lingua Pairs, a word-matching memory game, lives under Learning.",
       "faq": [
         {
           "q": "Which of these games work offline?",
-          "a": "Knowdrop, Mahjong365, Pipwhistle and Sunday Canasta play offline, and the whole Tankageddon campaign plays without internet. Knowdrop's friends, leaderboards and live parties need a connection. For Gleamhold, CyberManiac and Stitch Parade, ads and purchases need a connection, and each game's own page says more."
+          "a": "Knowdrop, Mahjong365, Pipwhistle, Sunday Canasta, Pylonfall, Grudge Row and Batter Canal play offline, and the whole Tankageddon campaign plays without internet. Knowdrop's friends, leaderboards and live parties need a connection. For Gleamhold, CyberManiac and Stitch Parade, ads and purchases need a connection, and each game's own page says more."
         },
         {
           "q": "Are they free?",
-          "a": "Seven of the eight are free to start. Sunday Canasta is paid once and has no ads. Knowdrop, Tankageddon and CyberManiac show a banner ad, Mahjong365 shows one small banner with no pop-up ads, Gleamhold shows a banner on menus and end screens only, Pipwhistle can show an ad between rounds, and Stitch Parade shows ads on menus and result screens. A purchase removes the ads in each of those. Gleamhold and CyberManiac also offer a video ad that you start yourself."
+          "a": "Eight of the eleven are free to start. Sunday Canasta, Grudge Row and Batter Canal are paid once and have no ads. Knowdrop, Tankageddon and CyberManiac show a banner ad, Mahjong365 shows one small banner with no pop-up ads, Gleamhold shows a banner on menus and end screens only, Pylonfall shows one on its menus and never during a mission, Pipwhistle can show an ad between rounds, and Stitch Parade shows ads on menus and result screens. A purchase removes the ads in each of those. Gleamhold, CyberManiac and Pylonfall also offer a video ad that you start yourself."
         },
         {
           "q": "Do I need an account?",
-          "a": "No. Mahjong365, Pipwhistle, Sunday Canasta, Tankageddon, Gleamhold, CyberManiac and Stitch Parade need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
+          "a": "No. Mahjong365, Pipwhistle, Sunday Canasta, Tankageddon, Gleamhold, CyberManiac, Stitch Parade, Pylonfall, Grudge Row and Batter Canal need no account, and progress stays on your device. Knowdrop can be played without one; picking a nickname and avatar creates a simple online account for friends and leaderboards, with no email address or password."
         },
         {
           "q": "What is Stitch Parade?",
@@ -62,7 +62,7 @@
         },
         {
           "q": "Which one should I start with?",
-          "a": "Start with Knowdrop for a daily habit or a quiz night with friends, Mahjong365 for a calm puzzle with large tiles, Pipwhistle for Mexican Train dominoes, Sunday Canasta for hand and foot, Tankageddon for arcade action with boss fights, Gleamhold for tower defense that plays itself while you plan, CyberManiac for a fast maze chase with upgrades and Stitch Parade for a cozy puzzle."
+          "a": "Start with Knowdrop for a daily habit or a quiz night with friends, Mahjong365 for a calm puzzle with large tiles, Pipwhistle for Mexican Train dominoes, Sunday Canasta for hand and foot, Tankageddon for arcade action with boss fights, Gleamhold for tower defense that plays itself while you plan, CyberManiac for a fast maze chase with upgrades, Stitch Parade for a cozy puzzle, Pylonfall for tower defense where you place every tower, Grudge Row for Spite and Malice, and Batter Canal for a calm cooking game on iPhone and iPad."
         }
       ]
     },
@@ -70,10 +70,10 @@
       "id": "learning",
       "name": "Learning",
       "path": "/learning/",
-      "title": "Learning Apps: Languages, Grammar and Exam Practice",
-      "description": "Learn words with Lingua Pairs, read books with Multilingual Reader, study grammar with Bilingua Tutor and practise for exams with Prep 4 Cert and Tailcomb.",
-      "h1": "Learning apps: languages, grammar and exam practice",
-      "intro": "Six apps for learning by doing. Lingua Pairs builds vocabulary with a memory game, Multilingual Reader lets you read your own books with a translation under every sentence, Bilingua Tutor explains the grammar rule behind every mistake, Zegwoord practises Dutch words with pictures, Tailcomb coaches you for the US cosmetology exam, and Prep 4 Cert prepares you for Microsoft certification exams with original practice questions. None of them needs an account.",
+      "title": "Learning Apps: Languages, Exams and Bass Guitar",
+      "description": "Learn words with Lingua Pairs, read books with Multilingual Reader, study grammar with Bilingua Tutor, practise for exams, and play bass in time with Low Room.",
+      "h1": "Learning apps: languages, grammar, exam practice and bass guitar",
+      "intro": "Seven apps for learning by doing. Lingua Pairs builds vocabulary with a memory game, Multilingual Reader lets you read your own books with a translation under every sentence, Bilingua Tutor explains the grammar rule behind every mistake, Zegwoord practises Dutch words with pictures, Tailcomb coaches you for the US cosmetology exam, and Prep 4 Cert prepares you for Microsoft certification exams with original practice questions. Low Room listens while you play bass and shows if you are in time. None of them needs an account.",
       "faq": [
         {
           "q": "Which app is best for learning vocabulary?",
@@ -89,7 +89,7 @@
         },
         {
           "q": "Do these apps need an account or a subscription?",
-          "a": "No account for any of them. Tailcomb and Zegwoord have a free part and a paid plan; the others have no subscription. Lingua Pairs and Prep 4 Cert are free with a small banner that a one-time purchase removes. Multilingual Reader has no ads, a 14-day free trial and then one payment. Bilingua Tutor has no ads either: its grammar map and reviews stay free, and its AI features need a one-time unlock after a 14-day trial on Android."
+          "a": "No account for any of them. Tailcomb, Zegwoord and Low Room have a free part and a paid plan; the others have no subscription. Lingua Pairs and Prep 4 Cert are free with a small banner that a one-time purchase removes. Multilingual Reader has no ads, a 14-day free trial and then one payment. Bilingua Tutor has no ads either: its grammar map and reviews stay free, and its AI features need a one-time unlock after a 14-day trial on Android."
         },
         {
           "q": "Which app is best for learning grammar?",
@@ -461,6 +461,119 @@
       "youtube": ""
     },
     {
+      "id": "pylonfall",
+      "name": "Pylonfall",
+      "descriptor": "3D sci-fi tower defense",
+      "category": "games",
+      "package": "com.kalmarium.pylonfall",
+      "site": "https://pylonfall.kalmarium.com/",
+      "hook": "A 3D sci-fi tower defense against enemies by land, air and sea",
+      "bullets": [
+        "Ten tower types, each with its own special upgrade",
+        "A campaign of 99 missions with boss machines",
+        "Plays offline, no account needed"
+      ],
+      "audience": "Tower defense players",
+      "price": "Free with a small banner on the menus; one payment removes it",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#0E7490",
+      "long": "Pylonfall is a 3D sci-fi tower defense. You build pylons on a dark, glowing battlefield and hold the core against walkers, gunships, warships and machines that dig. Every wave shows what is coming, so you can plan ahead. There are ten towers, from the Pulse Laser to the Torpedo Bay, each with three upgrade levels and a special upgrade of its own. The campaign has 99 missions with named bosses such as the Titan and the Leviathan, and Skirmish mode builds fresh maps in three sizes. The banner never shows during a mission.",
+      "who": "People who like to plan a defense, then watch it hold.",
+      "pick": "Pylonfall for tower defense with towers you place yourself.",
+      "alt": {
+        "icon": "Pylonfall app icon",
+        "tile": "A glowing blue battlefield seen from above, with the title Pylonfall",
+        "shots": [
+          "A river map in Pylonfall with the Titan boss on its way",
+          "Choosing a tower to build",
+          "A red desert map just before wave nine"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "grudge-row",
+      "name": "Grudge Row",
+      "descriptor": "Spite and Malice card game",
+      "category": "games",
+      "package": "com.kalmarium.grudgerow",
+      "site": "https://grudgerow.kalmarium.com/",
+      "hook": "Spite and Malice against six painted rogues, with very large cards",
+      "bullets": [
+        "Your own house rules for piles, stacks, jokers and aces",
+        "Six rogues who each play differently",
+        "Two people can share one phone"
+      ],
+      "audience": "Card players who know Spite and Malice, also called Cat and Mouse",
+      "price": "Paid once, no ads and nothing more to buy",
+      "offerPrice": "4.99",
+      "offerCurrency": "USD",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#7A1F33",
+      "long": "Grudge Row is the card game Spite and Malice, the way it is played at the kitchen table. Six rogues hang on the wall. Pick one, sit down, and be the first to empty your goal pile. Silas hoards his kings, Finn forgets what he was saving, and Colonel Marsh thinks ahead. You set the goal pile, the stacks in the middle, the jokers and the aces the way you do it at home. The numbers fill the card, so you can read them at arm's length. Every shuffle is fixed before the deal, and you can check it afterwards.",
+      "who": "People who play cards at home and want large, clear cards.",
+      "pick": "Grudge Row for Spite and Malice.",
+      "alt": {
+        "icon": "Grudge Row app icon",
+        "tile": "Three painted card players holding their cards next to the title Grudge Row",
+        "shots": [
+          "A game against Silas Crowe in Grudge Row",
+          "Six rogues on the wall to choose from",
+          "Large cards with numbers that fill the card"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "batter-canal",
+      "name": "Batter Canal",
+      "descriptor": "cozy Dutch pancake game",
+      "category": "games",
+      "package": "com.kalmarium.battercanal",
+      "appStore": {
+        "id": "6852070216",
+        "url": "https://apps.apple.com/app/id6852070216"
+      },
+      "iosOnly": true,
+      "site": "https://battercanal.kalmarium.com/",
+      "hook": "Pour, brown and flip Dutch pancakes in one black iron pan",
+      "bullets": [
+        "24 days of story with ten regular guests",
+        "No countdowns, and orders are drawn in chalk",
+        "No ads, no account, works without the internet"
+      ],
+      "audience": "Players who like calm cooking games",
+      "price": "Paid once, no ads and nothing more to buy",
+      "offerPrice": "2.99",
+      "offerCurrency": "USD",
+      "schemaType": "VideoGame",
+      "applicationCategory": "GameApplication",
+      "accent": "#2C5AA0",
+      "long": "Batter Canal is a calm cooking game in a warm kitchen on a canal in Utrecht. Hold your finger over the pan and batter runs from the jug. Move, and you draw the shape. The batter spreads, bubbles and browns, and then you flick up to turn it over. The story runs for 24 days in snowy Utrecht and a misty windmill village, with ten guests who come back and remember your last pancake. You lay 21 toppings by hand and bake poffertjes in a pan with 14 hollows. There are no countdowns and no angry faces.",
+      "who": "People who want a slow, friendly game for a few minutes a day.",
+      "pick": "Batter Canal to bake pancakes without a clock.",
+      "alt": {
+        "icon": "Batter Canal app icon",
+        "tile": "A grey cat next to a pancake with a heart in a black iron pan, in front of Delft blue tiles",
+        "shots": [
+          "A pancake browning in the pan in Batter Canal",
+          "A pancake in the air above the pan",
+          "Lotte, a guest at the window table"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
       "id": "lingua-pairs",
       "name": "Lingua Pairs",
       "descriptor": "language memory game",
@@ -710,6 +823,42 @@
           "The house with all its rooms in Zegwoord",
           "The kitchen with cup, spoon and bread",
           "One word with its picture and sound"
+        ]
+      },
+      "aiArt": true,
+      "video": null,
+      "youtube": ""
+    },
+    {
+      "id": "low-room",
+      "name": "Low Room",
+      "descriptor": "bass guitar coach",
+      "category": "learning",
+      "package": "com.kalmarium.lowroom",
+      "site": "https://lowroom.kalmarium.com/",
+      "hook": "Play bass with a band and see on every note if you are early or late",
+      "bullets": [
+        "44 bass lines in eight styles and 30 short lessons",
+        "A tuner for four and five strings",
+        "The sound is used at once, never saved and never sent"
+      ],
+      "audience": "People who learn bass guitar at home",
+      "price": "Tuner, lessons 1 to 5 and one full line are free; a monthly or yearly subscription opens the rest",
+      "offerPrice": "0",
+      "offerCurrency": "EUR",
+      "schemaType": "MobileApplication",
+      "applicationCategory": "MusicApplication",
+      "accent": "#9A4A12",
+      "long": "Low Room listens while you play bass and tells you, note by note and in milliseconds, if you were early or late. A band of drums and keys counts in and plays, and a needle like the one on an old amp leans left or right. After each take you get one plain answer and one thing to try next. There are 44 lines in eight styles, from rock to walking bass, and 30 lessons that start with one string and one sound. You can slow the band down or loop two bars. It has no ads and needs no account.",
+      "who": "People who own a bass and practise alone at home.",
+      "pick": "Low Room to play bass in time.",
+      "alt": {
+        "icon": "Low Room app icon",
+        "tile": "A glowing tube amplifier and bass strings next to the title Low Room",
+        "shots": [
+          "Playing along with a band in Low Room, 8 milliseconds late",
+          "The result after a take with one clear answer",
+          "The tuner with its warm needle"
         ]
       },
       "aiArt": true,
