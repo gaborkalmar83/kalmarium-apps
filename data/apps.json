@@ -752,15 +752,15 @@
       "video": {
         "file": "video/bilingua.mp4",
         "poster": "video/bilingua-poster.webp",
-        "duration": 46,
-        "uploadDate": "2026-11-15",
+        "duration": 32,
+        "uploadDate": "2027-01-01",
         "width": 1280,
         "height": 720,
-        "bytes": 1225252,
-        "title": "Multilingual Reader: read real books in the language you are learning",
-        "description": "A promo video for Multilingual Reader: a translation under every sentence, word lookup, flashcards and offline translation."
+        "bytes": 1146056,
+        "title": "Multilingual Reader: read your own books with a translation under every sentence",
+        "description": "Multilingual Reader is a book reader for people who learn a language by reading."
       },
-      "youtube": "ditH32F_NWM",
+      "youtube": "",
       "appStore": {
         "id": "6840310734",
         "url": "https://apps.apple.com/app/id6840310734"
@@ -849,7 +849,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/prep4cert.mp4",
+        "poster": "img/prep4cert/tile.webp",
+        "duration": 32,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 1010060,
+        "title": "Prep 4 Cert: practice questions for 47 Microsoft exams",
+        "description": "Prep 4 Cert is a study app for Microsoft certification exams, from AZ-900 and AZ-104 to SC-900 and PL-300, 47 exams in all."
+      },
       "youtube": ""
     },
     {
@@ -1081,7 +1091,17 @@
         ]
       },
       "aiArt": true,
-      "video": null,
+      "video": {
+        "file": "video/lazy-intercom.mp4",
+        "poster": "img/lazy-intercom/tile.webp",
+        "duration": 30,
+        "uploadDate": "2027-01-01",
+        "width": 1280,
+        "height": 720,
+        "bytes": 918588,
+        "title": "Lazy Intercom: a voice intercom for your family, on the phones you have",
+        "description": "Lazy Intercom turns the Android phones in your home into a voice intercom."
+      },
       "youtube": ""
     },
     {
